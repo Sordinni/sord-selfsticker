@@ -209,7 +209,15 @@ export class SessionManager {
 
         logger.info(`[Session] WhatsApp companion connected successfully for: ${cleanPhone}`);
         sessionData.status = "connected";
-        sessionData.reconnectAttempts = 0;
+        sessionData.connectedAt = Date.now();
+        if (sessionData.stableTimer) clearTimeout(sessionData.stableTimer);
+        sessionData.stableTimer = setTimeout(() => {
+          sessionData.stableTimer = null;
+          if (sessionData.sock === sock && sessionData.status === "connected") {
+            sessionData.reconnectAttempts = 0;
+          }
+        }, 120000);
+        sessionData.stableTimer.unref?.();
         if (sessionData.reconnectTimer) {
           clearTimeout(sessionData.reconnectTimer);
           sessionData.reconnectTimer = null;
@@ -219,10 +227,18 @@ export class SessionManager {
 
       if (connection === "close") {
         const statusCode = lastDisconnect?.error?.output?.statusCode;
+        const reason = lastDisconnect?.error?.message || null;
+        const uptimeMs = sessionData.connectedAt ? Date.now() - sessionData.connectedAt : null;
         const shouldReconnect = statusCode !== DisconnectReason.loggedOut;
 
+        if (sessionData.stableTimer) {
+          clearTimeout(sessionData.stableTimer);
+          sessionData.stableTimer = null;
+        }
+
         logger.warn(
-          `[Session] Connection closed for ${cleanPhone}. Reason: ${statusCode}, Reconnect: ${shouldReconnect}`
+          { statusCode, reason, uptimeMs, reconnect: shouldReconnect },
+          `[Session] Connection closed for ${cleanPhone}`
         );
 
         try {

@@ -60,7 +60,7 @@ export function createConnection(baileysVersion, auth, baileyLogger, pairingNumb
     ...(shouldUsePairingCode ? { usePairingCode: true } : {}),
     defaultQueryTimeoutMs: 60000,
     connectTimeoutMs: 60000,
-    keepAliveIntervalMs: 10000,
+    keepAliveIntervalMs: 30000,
     emitOwnEvents: true,
     fireInitQueries: true,
     generateHighQualityLinkPreview: true,
