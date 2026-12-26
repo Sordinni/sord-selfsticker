@@ -180,14 +180,21 @@ export class SessionManager {
       isInitialPairing ? cleanPhone : ""
     );
 
+    let lastKnownLid = state.creds?.me?.lid || null;
     const sock = naruyaizumi(connectionConfig);
     sessionData.sock = sock;
+    attachZeroSightHandler(sock, cleanPhone, logger);
 
-    sock.ev.on("creds.update", () =>
-      Promise.resolve(saveCreds()).catch((err) => {
+    sock.ev.on("creds.update", () => {
+      if (state.creds?.me?.lid) {
+        lastKnownLid = state.creds.me.lid;
+      } else if (lastKnownLid && state.creds?.me) {
+        state.creds.me.lid = lastKnownLid;
+      }
+      return Promise.resolve(saveCreds()).catch((err) => {
         logger.error({ err }, `[Session] Failed persisting credentials for ${cleanPhone}`);
-      })
-    );
+      });
+    });
 
     sock.ev.on("connection.update", async (update) => {
       if (sessionData.sock !== sock || sessionData.disconnecting) return;
@@ -210,6 +217,7 @@ export class SessionManager {
         logger.info(`[Session] WhatsApp companion connected successfully for: ${cleanPhone}`);
         sessionData.status = "connected";
         sessionData.connectedAt = Date.now();
+        sessionData.consecutive416 = 0;
         if (sessionData.stableTimer) clearTimeout(sessionData.stableTimer);
         sessionData.stableTimer = setTimeout(() => {
           sessionData.stableTimer = null;
@@ -251,10 +259,20 @@ export class SessionManager {
           sessionData.reconnectTimer = null;
         }
 
+        if (statusCode === 416) {
+          sessionData.consecutive416 = (sessionData.consecutive416 || 0) + 1;
+        } else {
+          sessionData.consecutive416 = 0;
+        }
+
         if (!shouldReconnect) {
           sessionData.sock = null;
           sessionData.status = "logged_out";
           await this.disconnect(cleanPhone).catch(() => {});
+        } else if (sessionData.consecutive416 >= 3) {
+          sessionData.sock = null;
+          sessionData.status = "disconnected";
+          logger.warn(`[Session] Aborting reconnect loop after repeated 416 failures for ${cleanPhone}`);
         } else if (
           state.creds.registered ||
           statusCode === DisconnectReason.restartRequired ||

@@ -1,37 +1,37 @@
 {
   "C:\\Users\\sordinni\\sord-selfsticker\\package.json": {
-    "mtime": 1792573576.5934925,
-    "ast_hash": "743b0c01ff25101458bccf09f9a67b2b",
+    "mtime": 1795587307.7437873,
+    "ast_hash": "334ad54c0c2d22c8520bc4e8d843de92",
     "semantic_hash": ""
   },
   "C:\\Users\\sordinni\\sord-selfsticker\\src\\config.js": {
-    "mtime": 1793582714.3829763,
-    "ast_hash": "deee0e49942c3788eda29eaa0e6085d0",
+    "mtime": 1797186032.0739007,
+    "ast_hash": "2c486cc155ae25d42bdda45990f9b9b2",
     "semantic_hash": ""
   },
   "C:\\Users\\sordinni\\sord-selfsticker\\src\\index.js": {
-    "mtime": 1793582806.9806595,
-    "ast_hash": "e207ac1c34f1f2ab6633515405c086f2",
+    "mtime": 1795587432.3872123,
+    "ast_hash": "c0f35060771b224b6e486cbf3565e7e2",
     "semantic_hash": ""
   },
   "C:\\Users\\sordinni\\sord-selfsticker\\src\\baileys\\session-manager.js": {
-    "mtime": 1793582737.8535268,
-    "ast_hash": "af66ffa551376e706d9c6267d15b9906",
+    "mtime": 1797184173.3083816,
+    "ast_hash": "1f39ed0a23190c364ed5ed754791744a",
     "semantic_hash": ""
   },
   "C:\\Users\\sordinni\\sord-selfsticker\\src\\baileys\\zero-sight.js": {
-    "mtime": 1793582794.958326,
-    "ast_hash": "724baf22cbdb6cb977a8031bd220f594",
+    "mtime": 1797186044.6657486,
+    "ast_hash": "c5be259330a25c16b6c83d83b5762fcb",
     "semantic_hash": ""
   },
   "C:\\Users\\sordinni\\sord-selfsticker\\src\\security\\sanitizer.js": {
-    "mtime": 1792573665.188177,
-    "ast_hash": "797e74931fb2902dbd953516ced34d3d",
+    "mtime": 1795587348.497056,
+    "ast_hash": "8272e6694ccf5b8ab78bc12ef5e9252f",
     "semantic_hash": ""
   },
   "C:\\Users\\sordinni\\sord-selfsticker\\src\\sticker\\converter.js": {
-    "mtime": 1793580872.7864475,
-    "ast_hash": "94ca4795d3ef0f225f6bc22398cfd591",
+    "mtime": 1797184173.3524165,
+    "ast_hash": "92ba8078ad76f0eff57a93dea4f1dee0",
     "semantic_hash": ""
   },
   "C:\\Users\\sordinni\\sord-selfsticker\\DISCLAIMER.md": {
@@ -45,8 +45,8 @@
     "semantic_hash": ""
   },
   "C:\\Users\\sordinni\\sord-selfsticker\\README.md": {
-    "mtime": 1793582835.5757253,
-    "ast_hash": "5b8b712bdd055e75f15dc58adef287a8",
+    "mtime": 1795587534.9740193,
+    "ast_hash": "878cf896d34922e2324e043601039254",
     "semantic_hash": ""
   },
   "C:\\Users\\sordinni\\sord-selfsticker\\SECURITY.md": {
@@ -55,18 +55,113 @@
     "semantic_hash": ""
   },
   "C:\\Users\\sordinni\\sord-selfsticker\\src\\baileys\\connection.js": {
-    "mtime": 1792593336.1544032,
-    "ast_hash": "ca3b8501415f25f07ff1c8c90dffd0df",
+    "mtime": 1796365308.6630163,
+    "ast_hash": "e8542059693a0349052d5b87d5904f64",
     "semantic_hash": ""
   },
   "C:\\Users\\sordinni\\sord-selfsticker\\src\\baileys\\socket.js": {
-    "mtime": 1792593084.1541038,
-    "ast_hash": "8cc6ab46dfb78ff7615f4d1f0bcd0e73",
+    "mtime": 1796327927.0030284,
+    "ast_hash": "424a9279e461b6cfa90be6e93fd7d16a",
     "semantic_hash": ""
   },
   "C:\\Users\\sordinni\\sord-selfsticker\\src\\sticker\\user-prefs.js": {
-    "mtime": 1793580850.639577,
-    "ast_hash": "8f7c561d44cdb0cae0602050f8455e4b",
+    "mtime": 1795592482.1741445,
+    "ast_hash": "fe0f30fa6502857b50d31994e921c330",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\src\\app.js": {
+    "mtime": 1795587430.5387058,
+    "ast_hash": "b36dd9f60973e49c98cef389667882b3",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\src\\security\\limited-stream.js": {
+    "mtime": 1795587350.435831,
+    "ast_hash": "b91d4ade0a64ea53f493c7816b0c841e",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\src\\security\\live-message.js": {
+    "mtime": 1797186032.0965302,
+    "ast_hash": "f6353c0e6bf5f813a999d546aba90b27",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\src\\security\\rate-limit.js": {
+    "mtime": 1795587353.0627763,
+    "ast_hash": "ff0b24c5232025ab84d8717038578a28",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\src\\security\\temp-files.js": {
+    "mtime": 1797186032.128378,
+    "ast_hash": "c19d30d703d6efa1e740ac8c73db20c5",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\src\\security\\work-queue.js": {
+    "mtime": 1795587356.3054662,
+    "ast_hash": "6e7c030d9baa04d31357a9627009c292",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\src\\sticker\\audio-sticker.js": {
+    "mtime": 1795587488.9336975,
+    "ast_hash": "d5f70a12002e090bdd463f2b3c155f77",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\tests\\app.test.js": {
+    "mtime": 1795587544.88121,
+    "ast_hash": "edd99f8d063d276dcce5a98e806a706d",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\tests\\audio-sticker.test.js": {
+    "mtime": 1795587535.9915822,
+    "ast_hash": "56d2887c4d46cee2d8e3b9c9b3c65c8c",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\tests\\converter.test.js": {
+    "mtime": 1795592485.9044137,
+    "ast_hash": "e6a81ab749e50dce64f4f4b2c642aea9",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\tests\\ffmpeg-stickers.test.js": {
+    "mtime": 1795587588.389656,
+    "ast_hash": "31f52c04d7d6273ab676af0c181166e4",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\tests\\limited-stream.test.js": {
+    "mtime": 1795587538.4382699,
+    "ast_hash": "ac36f2109825ffc1647a526b7aaebe82",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\tests\\live-message.test.js": {
+    "mtime": 1795587539.8508282,
+    "ast_hash": "44f4c4671016048f2e83a3047f689f5d",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\tests\\self-chat.bun.spec.js": {
+    "mtime": 1795592490.6086183,
+    "ast_hash": "a9830589d4716e9ef8dd223236d61c18",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\tests\\session-manager.bun.spec.js": {
+    "mtime": 1795587546.4753728,
+    "ast_hash": "e096a1074e74cc8857b6545d016ae504",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\tests\\socket-presence.test.js": {
+    "mtime": 1796327950.7432423,
+    "ast_hash": "c8e42c1f3e77e0275cb429a98d831165",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\tests\\temp-files.test.js": {
+    "mtime": 1795587540.8861861,
+    "ast_hash": "7f1e04b29a92fdc2de477d7ffc919831",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\tests\\user-prefs.test.js": {
+    "mtime": 1795592487.459016,
+    "ast_hash": "37e14fa11ebbc7cb2457ace196e7abe4",
+    "semantic_hash": ""
+  },
+  "C:\\Users\\sordinni\\sord-selfsticker\\tests\\work-queue.test.js": {
+    "mtime": 1795587543.1574464,
+    "ast_hash": "6f9830ffc148a0a17df0f847db49b405",
     "semantic_hash": ""
   }
 }

@@ -30,6 +30,55 @@ export const mediaQueue = new WorkQueue({
   maxPerKey: 2,
 });
 const botSentMsgIds = new Set();
+const attachedSockets = new WeakSet();
+
+function normalizeJidIdentity(jid) {
+  if (!jid || typeof jid !== "string") return "";
+  const normalized = jidNormalizedUser(jid);
+  if (!normalized) return "";
+  const atIdx = normalized.indexOf("@");
+  if (atIdx < 0) return "";
+  const userPart = normalized.slice(0, atIdx).split("_")[0];
+  let server = normalized.slice(atIdx + 1);
+  if (server === "hosted") server = "s.whatsapp.net";
+  else if (server === "hosted.lid") server = "lid";
+  return `${userPart}@${server}`;
+}
+
+async function resolveLidMappingSelfMatch(sock, rawRemoteJid, normalizedRemote, cleanPhone, selfJids) {
+  const mapping = sock?.signalRepository?.lidMapping;
+  if (!mapping) return false;
+  if (normalizedRemote.endsWith("@lid") && typeof mapping.getPNForLID === "function") {
+    for (const candidate of new Set([rawRemoteJid, normalizedRemote])) {
+      if (!candidate) continue;
+      try {
+        const pn = await mapping.getPNForLID(candidate);
+        const normPn = normalizeJidIdentity(pn);
+        if (normPn && selfJids.has(normPn)) {
+          sock._selfstickerLid = normalizedRemote;
+          return true;
+        }
+      } catch (_) {}
+    }
+  }
+  if (typeof mapping.getLIDForPN === "function") {
+    const pnCandidates = new Set([`${cleanPhone}@s.whatsapp.net`]);
+    const myUserJid = normalizeJidIdentity(sock?.user?.id);
+    if (myUserJid && myUserJid.endsWith("@s.whatsapp.net")) pnCandidates.add(myUserJid);
+    for (const pn of pnCandidates) {
+      try {
+        const lid = await mapping.getLIDForPN(pn);
+        const normLid = normalizeJidIdentity(lid);
+        if (normLid) {
+          selfJids.add(normLid);
+          sock._selfstickerLid = normLid;
+          if (normLid === normalizedRemote) return true;
+        }
+      } catch (_) {}
+    }
+  }
+  return false;
+}
 
 /**
  * Registra o ID de mensagens enviadas pelo bot para evitar loops de eco no self-chat.
@@ -59,9 +108,10 @@ async function sendReply(sock, jid, text, quoted) {
 /**
  * Envia figurinha com rastreamento anti-eco.
  */
-async function sendSticker(sock, jid, sticker, quoted) {
+async function sendSticker(sock, jid, sticker, quoted, isAnimated = false) {
   try {
-    const sent = await sock.sendMessage(jid, { sticker }, { quoted });
+    const payload = isAnimated ? { sticker, isAnimated: true } : { sticker };
+    const sent = await sock.sendMessage(jid, payload, { quoted });
     trackBotMessage(sent);
     return sent;
   } catch (err) {
@@ -131,9 +181,14 @@ async function downloadMedia(sock, m, mediaNode, mediaType) {
  * @param {object} logger
  */
 export function attachZeroSightHandler(sock, cleanPhone, logger = console) {
+  if (sock && typeof sock === "object") {
+    if (attachedSockets.has(sock)) return;
+    attachedSockets.add(sock);
+  }
   sock.ev.on("messages.upsert", async ({ messages }) => {
     for (const m of messages) {
       let isAudioStickerCommand = false;
+      let replyJid = null;
       try {
         if (sock._selfstickerStopping || !m?.message || !isLiveMessage(m)) continue;
 
@@ -145,27 +200,52 @@ export function attachZeroSightHandler(sock, cleanPhone, logger = console) {
         // 2. Identifica os JIDs do usuario logado
         const myPhoneJid = `${cleanPhone}@s.whatsapp.net`;
         const myUserJid = sock.user?.id ? jidNormalizedUser(sock.user.id) : null;
-        const myLid = sock.user?.lid ? jidNormalizedUser(sock.user.lid) : null;
+        const myLid = sock.user?.lid ? jidNormalizedUser(sock.user.lid) : (sock._selfstickerLid || null);
 
-        const remoteJid = m.key?.remoteJid || "";
-        if (!remoteJid.endsWith("@s.whatsapp.net") && !remoteJid.endsWith("@lid")) continue;
+        const rawRemoteJid = m.key?.remoteJid || "";
+        const remoteJidAlt = m.key?.remoteJidAlt || "";
+        if (
+          !rawRemoteJid.endsWith("@s.whatsapp.net") &&
+          !rawRemoteJid.endsWith("@lid") &&
+          !rawRemoteJid.endsWith("@hosted") &&
+          !rawRemoteJid.endsWith("@hosted.lid")
+        ) {
+          continue;
+        }
 
         // ZERO-SIGHT: descarta grupos e listas de transmissao imediatamente
-        if (remoteJid.endsWith("@g.us") || remoteJid.endsWith("@broadcast")) {
+        if (rawRemoteJid.endsWith("@g.us") || rawRemoteJid.endsWith("@broadcast")) {
           continue;
         }
 
-        const normalizedRemote = jidNormalizedUser(remoteJid);
+        const normalizedRemote = normalizeJidIdentity(rawRemoteJid);
+        const selfJids = new Set([myPhoneJid]);
+        if (myUserJid) selfJids.add(normalizeJidIdentity(myUserJid));
+        if (myLid) selfJids.add(normalizeJidIdentity(myLid));
 
-        // Valida que a mensagem esta estritamente no chat consigo mesmo (self-chat)
-        const isSelfChat =
+        const matchedByPrimary = selfJids.has(normalizedRemote);
+        const matchedByAlt = !matchedByPrimary && Boolean(remoteJidAlt && selfJids.has(normalizeJidIdentity(remoteJidAlt)));
+        const matchedByLidMapping =
+          !matchedByPrimary &&
+          !matchedByAlt &&
+          await resolveLidMappingSelfMatch(sock, rawRemoteJid, normalizedRemote, cleanPhone, selfJids);
+
+        if (!matchedByPrimary && !matchedByAlt && !matchedByLidMapping) {
+          continue;
+        }
+
+        const isDirectExactSelf =
           normalizedRemote === myPhoneJid ||
-          (myUserJid && normalizedRemote === myUserJid) ||
-          (myLid && normalizedRemote === myLid);
-
-        if (!isSelfChat) {
-          continue;
-        }
+          (myUserJid && normalizedRemote === normalizeJidIdentity(myUserJid)) ||
+          (myLid && normalizedRemote === normalizeJidIdentity(myLid)) ||
+          matchedByLidMapping;
+        const isLidRemote = rawRemoteJid.endsWith("@lid") || rawRemoteJid.endsWith("@hosted.lid");
+        const remoteJid = isDirectExactSelf
+          ? rawRemoteJid
+          : isLidRemote
+            ? (myLid || myUserJid || myPhoneJid)
+            : (myUserJid || myPhoneJid);
+        replyJid = remoteJid;
 
         // Desempacota mensagem efemera ou visualizacao unica
         const rawMsg = m.message;
@@ -403,9 +483,9 @@ export function attachZeroSightHandler(sock, cleanPhone, logger = console) {
           }
         }
 
-        // Midia direta na mensagem
+        // Midia direta na mensagem (inclui video circular ptvMessage)
         const directImage = content.imageMessage;
-        const directVideo = content.videoMessage;
+        const directVideo = content.videoMessage || content.ptvMessage;
         const directDoc = content.documentMessage;
         const isDirectImage =
           Boolean(directImage) || (directDoc && directDoc.mimetype?.startsWith("image/"));
@@ -414,7 +494,7 @@ export function attachZeroSightHandler(sock, cleanPhone, logger = console) {
 
         // Midia citada (quoted)
         const quotedImage = quotedContent?.imageMessage;
-        const quotedVideo = quotedContent?.videoMessage;
+        const quotedVideo = quotedContent?.videoMessage || quotedContent?.ptvMessage;
         const quotedDoc = quotedContent?.documentMessage;
         const quotedSticker =
           quotedContent?.stickerMessage || quotedContent?.audioStickerMessage?.message?.stickerMessage;
@@ -442,7 +522,15 @@ export function attachZeroSightHandler(sock, cleanPhone, logger = console) {
           isImage = isQuotedImage;
           isVideo = isQuotedVideo;
           isSticker = isQuotedSticker;
-          sourceMsgForDownload = { message: quotedMsg };
+          const quotedKey = contextInfo?.stanzaId
+            ? {
+                remoteJid: rawRemoteJid,
+                fromMe: !contextInfo.participant,
+                id: contextInfo.stanzaId,
+                ...(contextInfo.participant ? { participant: contextInfo.participant } : {}),
+              }
+            : m.key;
+          sourceMsgForDownload = { key: quotedKey, message: quotedMsg };
         }
 
         // Se nao ha midia elegivel, encerra processamento
@@ -515,6 +603,12 @@ export function attachZeroSightHandler(sock, cleanPhone, logger = console) {
 
           if (!mediaBuffer || mediaBuffer.length === 0) {
             logger.warn(`[ZeroSight] Nao foi possivel baixar midia em ${cleanPhone}`);
+            await sendReply(
+              sock,
+              remoteJid,
+              "⚠️ Não foi possível baixar esta mídia. Tente reenviar o vídeo ou a imagem.",
+              m
+            );
             return;
           }
 
@@ -529,7 +623,7 @@ export function attachZeroSightHandler(sock, cleanPhone, logger = console) {
             });
             try {
               await sock.sendMessage(remoteJid, {
-                react: { text: "OK", key: m.key },
+                react: { text: "✅", key: m.key },
               });
             } catch (_) {}
             return;
@@ -562,15 +656,15 @@ export function attachZeroSightHandler(sock, cleanPhone, logger = console) {
 
           if (!stickerResult) {
             logger.warn(`[ZeroSight] Falha ao converter figurinha para ${cleanPhone}`);
-            return;
+            throw new Error("Não foi possível converter a figurinha.");
           }
 
-          const sent = await sendSticker(sock, remoteJid, stickerResult, m);
+          const sent = await sendSticker(sock, remoteJid, stickerResult, m, Boolean(isVideo));
           if (!sent) throw new Error("Envio de figurinha não confirmado.");
 
           try {
             await sock.sendMessage(remoteJid, {
-              react: { text: "OK", key: m.key },
+              react: { text: "✅", key: m.key },
             });
           } catch (_) {}
         });
@@ -613,6 +707,14 @@ export function attachZeroSightHandler(sock, cleanPhone, logger = console) {
           continue;
         }
         logger.error({ err }, `[ZeroSight] Erro ao processar mensagem no self-chat de ${cleanPhone}`);
+        if (replyJid && err?.output?.statusCode !== 428) {
+          await sendReply(
+            sock,
+            replyJid,
+            "⚠️ Não foi possível criar a figurinha agora. Tente reenviar a mídia ou usar um vídeo mais curto (até 10s).",
+            m
+          );
+        }
       }
     }
   });

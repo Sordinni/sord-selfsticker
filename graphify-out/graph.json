@@ -85,10 +85,19 @@
       "norm_label": "dev"
     },
     {
+      "label": "test",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "id": "sord_selfsticker_package_scripts_test",
+      "community": 1,
+      "norm_label": "test"
+    },
+    {
       "label": "keywords",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L11",
+      "source_location": "L12",
       "id": "sord_selfsticker_package_keywords",
       "community": 1,
       "norm_label": "keywords"
@@ -97,7 +106,7 @@
       "label": "author",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L21",
+      "source_location": "L22",
       "id": "sord_selfsticker_package_author",
       "community": 1,
       "norm_label": "author"
@@ -106,7 +115,7 @@
       "label": "license",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L22",
+      "source_location": "L23",
       "id": "sord_selfsticker_package_license",
       "community": 1,
       "norm_label": "license"
@@ -115,82 +124,118 @@
       "label": "dependencies",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L23",
+      "source_location": "L24",
       "id": "sord_selfsticker_package_dependencies",
-      "community": 3,
+      "community": 1,
       "norm_label": "dependencies"
     },
     {
       "label": "@whiskeysockets/baileys",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L24",
+      "source_location": "L25",
       "id": "sord_selfsticker_package_dependencies_whiskeysockets_baileys",
-      "community": 3,
+      "community": 1,
       "norm_label": "@whiskeysockets/baileys"
     },
     {
       "label": "cors",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L25",
+      "source_location": "L26",
       "id": "sord_selfsticker_package_dependencies_cors",
-      "community": 3,
+      "community": 1,
       "norm_label": "cors"
     },
     {
       "label": "express",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L26",
+      "source_location": "L27",
       "id": "sord_selfsticker_package_dependencies_express",
-      "community": 3,
+      "community": 1,
       "norm_label": "express"
     },
     {
       "label": "libphonenumber-js",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L27",
+      "source_location": "L28",
       "id": "sord_selfsticker_package_dependencies_libphonenumber_js",
-      "community": 3,
+      "community": 1,
       "norm_label": "libphonenumber-js"
     },
     {
       "label": "node-webpmux",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L28",
+      "source_location": "L29",
       "id": "sord_selfsticker_package_dependencies_node_webpmux",
-      "community": 3,
+      "community": 1,
       "norm_label": "node-webpmux"
     },
     {
       "label": "pino",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L29",
+      "source_location": "L30",
       "id": "sord_selfsticker_package_dependencies_pino",
-      "community": 3,
+      "community": 1,
       "norm_label": "pino"
     },
     {
       "label": "pino-pretty",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L30",
+      "source_location": "L31",
       "id": "sord_selfsticker_package_dependencies_pino_pretty",
-      "community": 3,
+      "community": 1,
       "norm_label": "pino-pretty"
     },
     {
       "label": "sharp",
       "file_type": "code",
       "source_file": "package.json",
-      "source_location": "L31",
+      "source_location": "L32",
       "id": "sord_selfsticker_package_dependencies_sharp",
-      "community": 3,
+      "community": 1,
       "norm_label": "sharp"
+    },
+    {
+      "label": "app.js",
+      "file_type": "code",
+      "source_file": "src/app.js",
+      "source_location": "L1",
+      "id": "src_app_js",
+      "community": 0,
+      "norm_label": "app.js"
+    },
+    {
+      "label": "isAllowedOrigin()",
+      "file_type": "code",
+      "source_file": "src/app.js",
+      "source_location": "L7",
+      "id": "src_app_isallowedorigin",
+      "community": 0,
+      "norm_label": "isallowedorigin()"
+    },
+    {
+      "label": "tokensMatch()",
+      "file_type": "code",
+      "source_file": "src/app.js",
+      "source_location": "L16",
+      "id": "src_app_tokensmatch",
+      "community": 0,
+      "norm_label": "tokensmatch()"
+    },
+    {
+      "label": "createApp()",
+      "file_type": "code",
+      "source_file": "src/app.js",
+      "source_location": "L27",
+      "id": "src_app_createapp",
+      "community": 0,
+      "norm_label": "createapp()"
     },
     {
       "label": "config.js",
@@ -198,25 +243,25 @@
       "source_file": "src/config.js",
       "source_location": "L1",
       "id": "src_config_js",
-      "community": 0,
+      "community": 8,
       "norm_label": "config.js"
     },
     {
       "label": "__dirname",
       "file_type": "code",
       "source_file": "src/config.js",
-      "source_location": "L4",
+      "source_location": "L5",
       "id": "src_config_dirname",
-      "community": 0,
+      "community": 8,
       "norm_label": "__dirname"
     },
     {
       "label": "config",
       "file_type": "code",
       "source_file": "src/config.js",
-      "source_location": "L6",
+      "source_location": "L7",
       "id": "src_config_config",
-      "community": 0,
+      "community": 8,
       "norm_label": "config"
     },
     {
@@ -229,64 +274,10 @@
       "norm_label": "index.js"
     },
     {
-      "label": "app",
-      "file_type": "code",
-      "source_file": "src/index.js",
-      "source_location": "L7",
-      "id": "src_index_app",
-      "community": 0,
-      "norm_label": "app"
-    },
-    {
-      "label": "validation",
-      "file_type": "code",
-      "source_file": "src/index.js",
-      "source_location": "L47",
-      "id": "src_index_validation",
-      "community": 0,
-      "norm_label": "validation"
-    },
-    {
-      "label": "rateCheck",
-      "file_type": "code",
-      "source_file": "src/index.js",
-      "source_location": "L55",
-      "id": "src_index_ratecheck",
-      "community": 0,
-      "norm_label": "ratecheck"
-    },
-    {
-      "label": "cleanPhone",
-      "file_type": "code",
-      "source_file": "src/index.js",
-      "source_location": "L90",
-      "id": "src_index_cleanphone",
-      "community": 0,
-      "norm_label": "cleanphone"
-    },
-    {
-      "label": "status",
-      "file_type": "code",
-      "source_file": "src/index.js",
-      "source_location": "L91",
-      "id": "src_index_status",
-      "community": 0,
-      "norm_label": "status"
-    },
-    {
-      "label": "text",
-      "file_type": "code",
-      "source_file": "src/index.js",
-      "source_location": "L133",
-      "id": "src_index_text",
-      "community": 0,
-      "norm_label": "text"
-    },
-    {
       "label": "main()",
       "file_type": "code",
       "source_file": "src/index.js",
-      "source_location": "L146",
+      "source_location": "L6",
       "id": "src_index_main",
       "community": 0,
       "norm_label": "main()"
@@ -349,7 +340,7 @@
       "label": "logger",
       "file_type": "code",
       "source_file": "src/baileys/session-manager.js",
-      "source_location": "L13",
+      "source_location": "L16",
       "id": "baileys_session_manager_logger",
       "community": 10,
       "norm_label": "logger"
@@ -358,7 +349,7 @@
       "label": "versionFetcher",
       "file_type": "code",
       "source_file": "src/baileys/session-manager.js",
-      "source_location": "L21",
+      "source_location": "L24",
       "id": "baileys_session_manager_versionfetcher",
       "community": 10,
       "norm_label": "versionfetcher"
@@ -367,7 +358,7 @@
       "label": "SessionManager",
       "file_type": "code",
       "source_file": "src/baileys/session-manager.js",
-      "source_location": "L23",
+      "source_location": "L26",
       "id": "baileys_session_manager_sessionmanager",
       "community": 7,
       "norm_label": "sessionmanager"
@@ -376,7 +367,7 @@
       "label": ".constructor()",
       "file_type": "code",
       "source_file": "src/baileys/session-manager.js",
-      "source_location": "L24",
+      "source_location": "L27",
       "id": "baileys_session_manager_sessionmanager_constructor",
       "community": 7,
       "norm_label": ".constructor()"
@@ -385,25 +376,43 @@
       "label": ".init()",
       "file_type": "code",
       "source_file": "src/baileys/session-manager.js",
-      "source_location": "L29",
+      "source_location": "L34",
       "id": "baileys_session_manager_sessionmanager_init",
       "community": 7,
       "norm_label": ".init()"
     },
     {
+      "label": ".restoreSessions()",
+      "file_type": "code",
+      "source_file": "src/baileys/session-manager.js",
+      "source_location": "L60",
+      "id": "baileys_session_manager_sessionmanager_restoresessions",
+      "community": 7,
+      "norm_label": ".restoresessions()"
+    },
+    {
       "label": ".getSessionPath()",
       "file_type": "code",
       "source_file": "src/baileys/session-manager.js",
-      "source_location": "L53",
+      "source_location": "L85",
       "id": "baileys_session_manager_sessionmanager_getsessionpath",
       "community": 7,
       "norm_label": ".getsessionpath()"
     },
     {
+      "label": ".scheduleReconnect()",
+      "file_type": "code",
+      "source_file": "src/baileys/session-manager.js",
+      "source_location": "L89",
+      "id": "baileys_session_manager_sessionmanager_schedulereconnect",
+      "community": 7,
+      "norm_label": ".schedulereconnect()"
+    },
+    {
       "label": ".connectSocket()",
       "file_type": "code",
       "source_file": "src/baileys/session-manager.js",
-      "source_location": "L62",
+      "source_location": "L130",
       "id": "baileys_session_manager_sessionmanager_connectsocket",
       "community": 7,
       "norm_label": ".connectsocket()"
@@ -412,7 +421,7 @@
       "label": ".startPairing()",
       "file_type": "code",
       "source_file": "src/baileys/session-manager.js",
-      "source_location": "L183",
+      "source_location": "L298",
       "id": "baileys_session_manager_sessionmanager_startpairing",
       "community": 7,
       "norm_label": ".startpairing()"
@@ -421,16 +430,25 @@
       "label": ".getStatus()",
       "file_type": "code",
       "source_file": "src/baileys/session-manager.js",
-      "source_location": "L257",
+      "source_location": "L402",
       "id": "baileys_session_manager_sessionmanager_getstatus",
       "community": 7,
       "norm_label": ".getstatus()"
     },
     {
+      "label": ".shutdown()",
+      "file_type": "code",
+      "source_file": "src/baileys/session-manager.js",
+      "source_location": "L417",
+      "id": "baileys_session_manager_sessionmanager_shutdown",
+      "community": 7,
+      "norm_label": ".shutdown()"
+    },
+    {
       "label": ".disconnect()",
       "file_type": "code",
       "source_file": "src/baileys/session-manager.js",
-      "source_location": "L273",
+      "source_location": "L443",
       "id": "baileys_session_manager_sessionmanager_disconnect",
       "community": 7,
       "norm_label": ".disconnect()"
@@ -439,7 +457,7 @@
       "label": ".disconnectAll()",
       "file_type": "code",
       "source_file": "src/baileys/session-manager.js",
-      "source_location": "L302",
+      "source_location": "L482",
       "id": "baileys_session_manager_sessionmanager_disconnectall",
       "community": 7,
       "norm_label": ".disconnectall()"
@@ -448,7 +466,7 @@
       "label": ".getRegisteredUsers()",
       "file_type": "code",
       "source_file": "src/baileys/session-manager.js",
-      "source_location": "L336",
+      "source_location": "L521",
       "id": "baileys_session_manager_sessionmanager_getregisteredusers",
       "community": 7,
       "norm_label": ".getregisteredusers()"
@@ -457,7 +475,7 @@
       "label": ".broadcast()",
       "file_type": "code",
       "source_file": "src/baileys/session-manager.js",
-      "source_location": "L384",
+      "source_location": "L569",
       "id": "baileys_session_manager_sessionmanager_broadcast",
       "community": 7,
       "norm_label": ".broadcast()"
@@ -468,16 +486,25 @@
       "source_file": "src/baileys/socket.js",
       "source_location": "L1",
       "id": "src_baileys_socket_js",
-      "community": 10,
+      "community": 5,
       "norm_label": "socket.js"
+    },
+    {
+      "label": "enforceOfflinePresence()",
+      "file_type": "code",
+      "source_file": "src/baileys/socket.js",
+      "source_location": "L12",
+      "id": "baileys_socket_enforceofflinepresence",
+      "community": 5,
+      "norm_label": "enforceofflinepresence()"
     },
     {
       "label": "naruyaizumi()",
       "file_type": "code",
       "source_file": "src/baileys/socket.js",
-      "source_location": "L7",
+      "source_location": "L93",
       "id": "baileys_socket_naruyaizumi",
-      "community": 10,
+      "community": 5,
       "norm_label": "naruyaizumi()"
     },
     {
@@ -486,80 +513,206 @@
       "source_file": "src/baileys/zero-sight.js",
       "source_location": "L1",
       "id": "src_baileys_zero_sight_js",
-      "community": 11,
+      "community": 10,
       "norm_label": "zero-sight.js"
     },
     {
       "label": "silentLogger",
       "file_type": "code",
       "source_file": "src/baileys/zero-sight.js",
-      "source_location": "L22",
+      "source_location": "L26",
       "id": "baileys_zero_sight_silentlogger",
-      "community": 11,
+      "community": 10,
       "norm_label": "silentlogger"
+    },
+    {
+      "label": "mediaQueue",
+      "file_type": "code",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L27",
+      "id": "baileys_zero_sight_mediaqueue",
+      "community": 10,
+      "norm_label": "mediaqueue"
     },
     {
       "label": "botSentMsgIds",
       "file_type": "code",
       "source_file": "src/baileys/zero-sight.js",
-      "source_location": "L23",
+      "source_location": "L32",
       "id": "baileys_zero_sight_botsentmsgids",
-      "community": 11,
+      "community": 10,
       "norm_label": "botsentmsgids"
+    },
+    {
+      "label": "attachedSockets",
+      "file_type": "code",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L33",
+      "id": "baileys_zero_sight_attachedsockets",
+      "community": 10,
+      "norm_label": "attachedsockets"
+    },
+    {
+      "label": "normalizeJidIdentity()",
+      "file_type": "code",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L35",
+      "id": "baileys_zero_sight_normalizejididentity",
+      "community": 10,
+      "norm_label": "normalizejididentity()"
+    },
+    {
+      "label": "resolveLidMappingSelfMatch()",
+      "file_type": "code",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L48",
+      "id": "baileys_zero_sight_resolvelidmappingselfmatch",
+      "community": 10,
+      "norm_label": "resolvelidmappingselfmatch()"
     },
     {
       "label": "trackBotMessage()",
       "file_type": "code",
       "source_file": "src/baileys/zero-sight.js",
-      "source_location": "L29",
+      "source_location": "L87",
       "id": "baileys_zero_sight_trackbotmessage",
-      "community": 11,
+      "community": 10,
       "norm_label": "trackbotmessage()"
     },
     {
       "label": "sendReply()",
       "file_type": "code",
       "source_file": "src/baileys/zero-sight.js",
-      "source_location": "L43",
+      "source_location": "L98",
       "id": "baileys_zero_sight_sendreply",
-      "community": 11,
+      "community": 10,
       "norm_label": "sendreply()"
     },
     {
       "label": "sendSticker()",
       "file_type": "code",
       "source_file": "src/baileys/zero-sight.js",
-      "source_location": "L60",
+      "source_location": "L111",
       "id": "baileys_zero_sight_sendsticker",
-      "community": 11,
+      "community": 10,
       "norm_label": "sendsticker()"
     },
     {
       "label": "extractText()",
       "file_type": "code",
       "source_file": "src/baileys/zero-sight.js",
-      "source_location": "L75",
+      "source_location": "L125",
       "id": "baileys_zero_sight_extracttext",
-      "community": 11,
+      "community": 10,
       "norm_label": "extracttext()"
     },
     {
       "label": "downloadMedia()",
       "file_type": "code",
       "source_file": "src/baileys/zero-sight.js",
-      "source_location": "L95",
+      "source_location": "L140",
       "id": "baileys_zero_sight_downloadmedia",
-      "community": 11,
+      "community": 4,
       "norm_label": "downloadmedia()"
     },
     {
       "label": "attachZeroSightHandler()",
       "file_type": "code",
       "source_file": "src/baileys/zero-sight.js",
-      "source_location": "L130",
+      "source_location": "L183",
       "id": "baileys_zero_sight_attachzerosighthandler",
       "community": 10,
       "norm_label": "attachzerosighthandler()"
+    },
+    {
+      "label": "limited-stream.js",
+      "file_type": "code",
+      "source_file": "src/security/limited-stream.js",
+      "source_location": "L1",
+      "id": "src_security_limited_stream_js",
+      "community": 5,
+      "norm_label": "limited-stream.js"
+    },
+    {
+      "label": "MediaLimitError",
+      "file_type": "code",
+      "source_file": "src/security/limited-stream.js",
+      "source_location": "L1",
+      "id": "security_limited_stream_medialimiterror",
+      "community": 5,
+      "norm_label": "medialimiterror"
+    },
+    {
+      "label": "readLimitedStream()",
+      "file_type": "code",
+      "source_file": "src/security/limited-stream.js",
+      "source_location": "L9",
+      "id": "security_limited_stream_readlimitedstream",
+      "community": 5,
+      "norm_label": "readlimitedstream()"
+    },
+    {
+      "label": "live-message.js",
+      "file_type": "code",
+      "source_file": "src/security/live-message.js",
+      "source_location": "L1",
+      "id": "src_security_live_message_js",
+      "community": 10,
+      "norm_label": "live-message.js"
+    },
+    {
+      "label": "startedAt",
+      "file_type": "code",
+      "source_file": "src/security/live-message.js",
+      "source_location": "L2",
+      "id": "security_live_message_startedat",
+      "community": 10,
+      "norm_label": "startedat"
+    },
+    {
+      "label": "isLiveMessage()",
+      "file_type": "code",
+      "source_file": "src/security/live-message.js",
+      "source_location": "L11",
+      "id": "security_live_message_islivemessage",
+      "community": 10,
+      "norm_label": "islivemessage()"
+    },
+    {
+      "label": "rate-limit.js",
+      "file_type": "code",
+      "source_file": "src/security/rate-limit.js",
+      "source_location": "L1",
+      "id": "src_security_rate_limit_js",
+      "community": 0,
+      "norm_label": "rate-limit.js"
+    },
+    {
+      "label": "FixedWindowLimiter",
+      "file_type": "code",
+      "source_file": "src/security/rate-limit.js",
+      "source_location": "L1",
+      "id": "security_rate_limit_fixedwindowlimiter",
+      "community": 0,
+      "norm_label": "fixedwindowlimiter"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "src/security/rate-limit.js",
+      "source_location": "L2",
+      "id": "security_rate_limit_fixedwindowlimiter_constructor",
+      "community": 0,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".allow()",
+      "file_type": "code",
+      "source_file": "src/security/rate-limit.js",
+      "source_location": "L10",
+      "id": "security_rate_limit_fixedwindowlimiter_allow",
+      "community": 0,
+      "norm_label": ".allow()"
     },
     {
       "label": "sanitizer.js",
@@ -592,7 +745,7 @@
       "label": "validateAndCleanPhone()",
       "file_type": "code",
       "source_file": "src/security/sanitizer.js",
-      "source_location": "L12",
+      "source_location": "L14",
       "id": "security_sanitizer_validateandcleanphone",
       "community": 0,
       "norm_label": "validateandcleanphone()"
@@ -601,10 +754,199 @@
       "label": "checkPairingLimits()",
       "file_type": "code",
       "source_file": "src/security/sanitizer.js",
-      "source_location": "L36",
+      "source_location": "L38",
       "id": "security_sanitizer_checkpairinglimits",
       "community": 0,
       "norm_label": "checkpairinglimits()"
+    },
+    {
+      "label": "temp-files.js",
+      "file_type": "code",
+      "source_file": "src/security/temp-files.js",
+      "source_location": "L1",
+      "id": "src_security_temp_files_js",
+      "community": 8,
+      "norm_label": "temp-files.js"
+    },
+    {
+      "label": "prefixes",
+      "file_type": "code",
+      "source_file": "src/security/temp-files.js",
+      "source_location": "L5",
+      "id": "security_temp_files_prefixes",
+      "community": 8,
+      "norm_label": "prefixes"
+    },
+    {
+      "label": "makeTempDirectory()",
+      "file_type": "code",
+      "source_file": "src/security/temp-files.js",
+      "source_location": "L12",
+      "id": "security_temp_files_maketempdirectory",
+      "community": 8,
+      "norm_label": "maketempdirectory()"
+    },
+    {
+      "label": "cleanupStaleTempDirectories()",
+      "file_type": "code",
+      "source_file": "src/security/temp-files.js",
+      "source_location": "L25",
+      "id": "security_temp_files_cleanupstaletempdirectories",
+      "community": 8,
+      "norm_label": "cleanupstaletempdirectories()"
+    },
+    {
+      "label": "work-queue.js",
+      "file_type": "code",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L1",
+      "id": "src_security_work_queue_js",
+      "community": 12,
+      "norm_label": "work-queue.js"
+    },
+    {
+      "label": "QueueFullError",
+      "file_type": "code",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L1",
+      "id": "security_work_queue_queuefullerror",
+      "community": 12,
+      "norm_label": "queuefullerror"
+    },
+    {
+      "label": "WorkQueue",
+      "file_type": "code",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L6",
+      "id": "security_work_queue_workqueue",
+      "community": 12,
+      "norm_label": "workqueue"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L7",
+      "id": "security_work_queue_workqueue_constructor",
+      "community": 12,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".run()",
+      "file_type": "code",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L25",
+      "id": "security_work_queue_workqueue_run",
+      "community": 12,
+      "norm_label": ".run()"
+    },
+    {
+      "label": ".drain()",
+      "file_type": "code",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L44",
+      "id": "security_work_queue_workqueue_drain",
+      "community": 12,
+      "norm_label": ".drain()"
+    },
+    {
+      "label": ".stopKey()",
+      "file_type": "code",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L69",
+      "id": "security_work_queue_workqueue_stopkey",
+      "community": 12,
+      "norm_label": ".stopkey()"
+    },
+    {
+      "label": ".releaseKey()",
+      "file_type": "code",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L93",
+      "id": "security_work_queue_workqueue_releasekey",
+      "community": 12,
+      "norm_label": ".releasekey()"
+    },
+    {
+      "label": ".close()",
+      "file_type": "code",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L97",
+      "id": "security_work_queue_workqueue_close",
+      "community": 12,
+      "norm_label": ".close()"
+    },
+    {
+      "label": "audio-sticker.js",
+      "file_type": "code",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L1",
+      "id": "src_sticker_audio_sticker_js",
+      "community": 8,
+      "norm_label": "audio-sticker.js"
+    },
+    {
+      "label": "execFileAsync",
+      "file_type": "code",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L17",
+      "id": "sticker_audio_sticker_execfileasync",
+      "community": 8,
+      "norm_label": "execfileasync"
+    },
+    {
+      "label": "installAudioStickerEncoding()",
+      "file_type": "code",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L24",
+      "id": "sticker_audio_sticker_installaudiostickerencoding",
+      "community": 8,
+      "norm_label": "installaudiostickerencoding()"
+    },
+    {
+      "label": "audioStickerPayload()",
+      "file_type": "code",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L59",
+      "id": "sticker_audio_sticker_audiostickerpayload",
+      "community": 8,
+      "norm_label": "audiostickerpayload()"
+    },
+    {
+      "label": "quoteContext()",
+      "file_type": "code",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L100",
+      "id": "sticker_audio_sticker_quotecontext",
+      "community": 8,
+      "norm_label": "quotecontext()"
+    },
+    {
+      "label": "fallbackWaveform()",
+      "file_type": "code",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L123",
+      "id": "sticker_audio_sticker_fallbackwaveform",
+      "community": 8,
+      "norm_label": "fallbackwaveform()"
+    },
+    {
+      "label": "computeWaveform()",
+      "file_type": "code",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L129",
+      "id": "sticker_audio_sticker_computewaveform",
+      "community": 8,
+      "norm_label": "computewaveform()"
+    },
+    {
+      "label": "sendAudioSticker()",
+      "file_type": "code",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L172",
+      "id": "sticker_audio_sticker_sendaudiosticker",
+      "community": 8,
+      "norm_label": "sendaudiosticker()"
     },
     {
       "label": "converter.js",
@@ -664,7 +1006,7 @@
       "label": "createStickerVideo()",
       "file_type": "code",
       "source_file": "src/sticker/converter.js",
-      "source_location": "L111",
+      "source_location": "L119",
       "id": "sticker_converter_createstickervideo",
       "community": 8,
       "norm_label": "createstickervideo()"
@@ -682,16 +1024,25 @@
       "label": "prefsCache",
       "file_type": "code",
       "source_file": "src/sticker/user-prefs.js",
-      "source_location": "L5",
+      "source_location": "L6",
       "id": "sticker_user_prefs_prefscache",
       "community": 11,
       "norm_label": "prefscache"
     },
     {
+      "label": "writeLocks",
+      "file_type": "code",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L7",
+      "id": "sticker_user_prefs_writelocks",
+      "community": 11,
+      "norm_label": "writelocks"
+    },
+    {
       "label": "cleanPhoneNumber()",
       "file_type": "code",
       "source_file": "src/sticker/user-prefs.js",
-      "source_location": "L12",
+      "source_location": "L9",
       "id": "sticker_user_prefs_cleanphonenumber",
       "community": 11,
       "norm_label": "cleanphonenumber()"
@@ -700,34 +1051,70 @@
       "label": "getDefaultPrefs()",
       "file_type": "code",
       "source_file": "src/sticker/user-prefs.js",
-      "source_location": "L20",
+      "source_location": "L13",
       "id": "sticker_user_prefs_getdefaultprefs",
       "community": 11,
       "norm_label": "getdefaultprefs()"
     },
     {
+      "label": "normalizePrefs()",
+      "file_type": "code",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L22",
+      "id": "sticker_user_prefs_normalizeprefs",
+      "community": 11,
+      "norm_label": "normalizeprefs()"
+    },
+    {
+      "label": "remember()",
+      "file_type": "code",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L32",
+      "id": "sticker_user_prefs_remember",
+      "community": 11,
+      "norm_label": "remember()"
+    },
+    {
       "label": "getPrefsFilePath()",
       "file_type": "code",
       "source_file": "src/sticker/user-prefs.js",
-      "source_location": "L34",
+      "source_location": "L40",
       "id": "sticker_user_prefs_getprefsfilepath",
       "community": 11,
       "norm_label": "getprefsfilepath()"
     },
     {
+      "label": "loadRaw()",
+      "file_type": "code",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L44",
+      "id": "sticker_user_prefs_loadraw",
+      "community": 11,
+      "norm_label": "loadraw()"
+    },
+    {
       "label": "getUserPrefs()",
       "file_type": "code",
       "source_file": "src/sticker/user-prefs.js",
-      "source_location": "L43",
+      "source_location": "L65",
       "id": "sticker_user_prefs_getuserprefs",
       "community": 11,
       "norm_label": "getuserprefs()"
     },
     {
+      "label": "update()",
+      "file_type": "code",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L88",
+      "id": "sticker_user_prefs_update",
+      "community": 11,
+      "norm_label": "update()"
+    },
+    {
       "label": "setUserPrefs()",
       "file_type": "code",
       "source_file": "src/sticker/user-prefs.js",
-      "source_location": "L74",
+      "source_location": "L142",
       "id": "sticker_user_prefs_setuserprefs",
       "community": 11,
       "norm_label": "setuserprefs()"
@@ -736,7 +1123,7 @@
       "label": "toggleUserPref()",
       "file_type": "code",
       "source_file": "src/sticker/user-prefs.js",
-      "source_location": "L106",
+      "source_location": "L158",
       "id": "sticker_user_prefs_toggleuserpref",
       "community": 11,
       "norm_label": "toggleuserpref()"
@@ -745,10 +1132,703 @@
       "label": "resetUserPrefs()",
       "file_type": "code",
       "source_file": "src/sticker/user-prefs.js",
-      "source_location": "L118",
+      "source_location": "L174",
       "id": "sticker_user_prefs_resetuserprefs",
       "community": 11,
       "norm_label": "resetuserprefs()"
+    },
+    {
+      "label": "forgetUserPrefs()",
+      "file_type": "code",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L178",
+      "id": "sticker_user_prefs_forgetuserprefs",
+      "community": 11,
+      "norm_label": "forgetuserprefs()"
+    },
+    {
+      "label": "flushUserPrefs()",
+      "file_type": "code",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L182",
+      "id": "sticker_user_prefs_flushuserprefs",
+      "community": 11,
+      "norm_label": "flushuserprefs()"
+    },
+    {
+      "label": "app.test.js",
+      "file_type": "code",
+      "source_file": "tests/app.test.js",
+      "source_location": "L1",
+      "id": "tests_app_test_js",
+      "community": 0,
+      "norm_label": "app.test.js"
+    },
+    {
+      "label": "calls",
+      "file_type": "code",
+      "source_file": "tests/app.test.js",
+      "source_location": "L6",
+      "id": "tests_app_test_calls",
+      "community": 0,
+      "norm_label": "calls"
+    },
+    {
+      "label": "manager",
+      "file_type": "code",
+      "source_file": "tests/app.test.js",
+      "source_location": "L7",
+      "id": "tests_app_test_manager",
+      "community": 0,
+      "norm_label": "manager"
+    },
+    {
+      "label": "config",
+      "file_type": "code",
+      "source_file": "tests/app.test.js",
+      "source_location": "L24",
+      "id": "tests_app_test_config",
+      "community": 0,
+      "norm_label": "config"
+    },
+    {
+      "label": "app",
+      "file_type": "code",
+      "source_file": "tests/app.test.js",
+      "source_location": "L31",
+      "id": "tests_app_test_app",
+      "community": 0,
+      "norm_label": "app"
+    },
+    {
+      "label": "server",
+      "file_type": "code",
+      "source_file": "tests/app.test.js",
+      "source_location": "L32",
+      "id": "tests_app_test_server",
+      "community": 0,
+      "norm_label": "server"
+    },
+    {
+      "label": "audio-sticker.test.js",
+      "file_type": "code",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L1",
+      "id": "tests_audio_sticker_test_js",
+      "community": 8,
+      "norm_label": "audio-sticker.test.js"
+    },
+    {
+      "label": "fields()",
+      "file_type": "code",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L10",
+      "id": "tests_audio_sticker_test_fields",
+      "community": 8,
+      "norm_label": "fields()"
+    },
+    {
+      "label": "upload",
+      "file_type": "code",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L44",
+      "id": "tests_audio_sticker_test_upload",
+      "community": 8,
+      "norm_label": "upload"
+    },
+    {
+      "label": "payload",
+      "file_type": "code",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L52",
+      "id": "tests_audio_sticker_test_payload",
+      "community": 8,
+      "norm_label": "payload"
+    },
+    {
+      "label": "root",
+      "file_type": "code",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L56",
+      "id": "tests_audio_sticker_test_root",
+      "community": 8,
+      "norm_label": "root"
+    },
+    {
+      "label": "wrappers",
+      "file_type": "code",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L57",
+      "id": "tests_audio_sticker_test_wrappers",
+      "community": 8,
+      "norm_label": "wrappers"
+    },
+    {
+      "label": "audioFields",
+      "file_type": "code",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L62",
+      "id": "tests_audio_sticker_test_audiofields",
+      "community": 8,
+      "norm_label": "audiofields"
+    },
+    {
+      "label": "converter.test.js",
+      "file_type": "code",
+      "source_file": "tests/converter.test.js",
+      "source_location": "L1",
+      "id": "tests_converter_test_js",
+      "community": 8,
+      "norm_label": "converter.test.js"
+    },
+    {
+      "label": "defaultImg",
+      "file_type": "code",
+      "source_file": "tests/converter.test.js",
+      "source_location": "L15",
+      "id": "tests_converter_test_defaultimg",
+      "community": 8,
+      "norm_label": "defaultimg"
+    },
+    {
+      "label": "img",
+      "file_type": "code",
+      "source_file": "tests/converter.test.js",
+      "source_location": "L26",
+      "id": "tests_converter_test_img",
+      "community": 8,
+      "norm_label": "img"
+    },
+    {
+      "label": "img2",
+      "file_type": "code",
+      "source_file": "tests/converter.test.js",
+      "source_location": "L32",
+      "id": "tests_converter_test_img2",
+      "community": 8,
+      "norm_label": "img2"
+    },
+    {
+      "label": "ffmpeg-stickers.test.js",
+      "file_type": "code",
+      "source_file": "tests/ffmpeg-stickers.test.js",
+      "source_location": "L1",
+      "id": "tests_ffmpeg_stickers_test_js",
+      "community": 8,
+      "norm_label": "ffmpeg-stickers.test.js"
+    },
+    {
+      "label": "execFileAsync",
+      "file_type": "code",
+      "source_file": "tests/ffmpeg-stickers.test.js",
+      "source_location": "L12",
+      "id": "tests_ffmpeg_stickers_test_execfileasync",
+      "community": 8,
+      "norm_label": "execfileasync"
+    },
+    {
+      "label": "mp4Path",
+      "file_type": "code",
+      "source_file": "tests/ffmpeg-stickers.test.js",
+      "source_location": "L16",
+      "id": "tests_ffmpeg_stickers_test_mp4path",
+      "community": 8,
+      "norm_label": "mp4path"
+    },
+    {
+      "label": "img",
+      "file_type": "code",
+      "source_file": "tests/ffmpeg-stickers.test.js",
+      "source_location": "L36",
+      "id": "tests_ffmpeg_stickers_test_img",
+      "community": 8,
+      "norm_label": "img"
+    },
+    {
+      "label": "sock",
+      "file_type": "code",
+      "source_file": "tests/ffmpeg-stickers.test.js",
+      "source_location": "L42",
+      "id": "tests_ffmpeg_stickers_test_sock",
+      "community": 8,
+      "norm_label": "sock"
+    },
+    {
+      "label": "limited-stream.test.js",
+      "file_type": "code",
+      "source_file": "tests/limited-stream.test.js",
+      "source_location": "L1",
+      "id": "tests_limited_stream_test_js",
+      "community": 5,
+      "norm_label": "limited-stream.test.js"
+    },
+    {
+      "label": "stalled",
+      "file_type": "code",
+      "source_file": "tests/limited-stream.test.js",
+      "source_location": "L18",
+      "id": "tests_limited_stream_test_stalled",
+      "community": 5,
+      "norm_label": "stalled"
+    },
+    {
+      "label": "live-message.test.js",
+      "file_type": "code",
+      "source_file": "tests/live-message.test.js",
+      "source_location": "L1",
+      "id": "tests_live_message_test_js",
+      "community": 10,
+      "norm_label": "live-message.test.js"
+    },
+    {
+      "label": "self-chat.bun.spec.js",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L1",
+      "id": "tests_self_chat_bun_spec_js",
+      "community": 4,
+      "norm_label": "self-chat.bun.spec.js"
+    },
+    {
+      "label": "updates",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L6",
+      "id": "tests_self_chat_bun_spec_updates",
+      "community": 4,
+      "norm_label": "updates"
+    },
+    {
+      "label": "sends",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L7",
+      "id": "tests_self_chat_bun_spec_sends",
+      "community": 4,
+      "norm_label": "sends"
+    },
+    {
+      "label": "audioCalls",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L8",
+      "id": "tests_self_chat_bun_spec_audiocalls",
+      "community": 4,
+      "norm_label": "audiocalls"
+    },
+    {
+      "label": "downloadMediaMessage()",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L13",
+      "id": "tests_self_chat_bun_spec_downloadmediamessage",
+      "community": 4,
+      "norm_label": "downloadmediamessage()"
+    },
+    {
+      "label": "broadcast()",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L18",
+      "id": "tests_self_chat_bun_spec_broadcast",
+      "community": 4,
+      "norm_label": "broadcast()"
+    },
+    {
+      "label": "createStickerImage()",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L24",
+      "id": "tests_self_chat_bun_spec_createstickerimage",
+      "community": 4,
+      "norm_label": "createstickerimage()"
+    },
+    {
+      "label": "createStickerVideo()",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L25",
+      "id": "tests_self_chat_bun_spec_createstickervideo",
+      "community": 4,
+      "norm_label": "createstickervideo()"
+    },
+    {
+      "label": "setStickerMetadata()",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L26",
+      "id": "tests_self_chat_bun_spec_setstickermetadata",
+      "community": 4,
+      "norm_label": "setstickermetadata()"
+    },
+    {
+      "label": "sendAudioSticker()",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L29",
+      "id": "tests_self_chat_bun_spec_sendaudiosticker",
+      "community": 4,
+      "norm_label": "sendaudiosticker()"
+    },
+    {
+      "label": "getUserPrefs()",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L34",
+      "id": "tests_self_chat_bun_spec_getuserprefs",
+      "community": 4,
+      "norm_label": "getuserprefs()"
+    },
+    {
+      "label": "setUserPrefs()",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L37",
+      "id": "tests_self_chat_bun_spec_setuserprefs",
+      "community": 4,
+      "norm_label": "setuserprefs()"
+    },
+    {
+      "label": "toggleUserPref()",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L40",
+      "id": "tests_self_chat_bun_spec_toggleuserpref",
+      "community": 4,
+      "norm_label": "toggleuserpref()"
+    },
+    {
+      "label": "resetUserPrefs()",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L43",
+      "id": "tests_self_chat_bun_spec_resetuserprefs",
+      "community": 4,
+      "norm_label": "resetuserprefs()"
+    },
+    {
+      "label": "sock",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L48",
+      "id": "tests_self_chat_bun_spec_sock",
+      "community": 4,
+      "norm_label": "sock"
+    },
+    {
+      "label": "current",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L62",
+      "id": "tests_self_chat_bun_spec_current",
+      "community": 4,
+      "norm_label": "current"
+    },
+    {
+      "label": "makeMsg()",
+      "file_type": "code",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L63",
+      "id": "tests_self_chat_bun_spec_makemsg",
+      "community": 4,
+      "norm_label": "makemsg()"
+    },
+    {
+      "label": "session-manager.bun.spec.js",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L1",
+      "id": "tests_session_manager_bun_spec_js",
+      "community": 3,
+      "norm_label": "session-manager.bun.spec.js"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L16",
+      "id": "tests_session_manager_bun_spec_version",
+      "community": 3,
+      "norm_label": "version"
+    },
+    {
+      "label": "saveCreds()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L23",
+      "id": "tests_session_manager_bun_spec_savecreds",
+      "community": 3,
+      "norm_label": "savecreds()"
+    },
+    {
+      "label": "info()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L29",
+      "id": "tests_session_manager_bun_spec_info",
+      "community": 3,
+      "norm_label": "info()"
+    },
+    {
+      "label": "warn()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L29",
+      "id": "tests_session_manager_bun_spec_warn",
+      "community": 3,
+      "norm_label": "warn()"
+    },
+    {
+      "label": "error()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L29",
+      "id": "tests_session_manager_bun_spec_error",
+      "community": 3,
+      "norm_label": "error()"
+    },
+    {
+      "label": "fetchVersion()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L33",
+      "id": "tests_session_manager_bun_spec_fetchversion",
+      "community": 3,
+      "norm_label": "fetchversion()"
+    },
+    {
+      "label": "createConnection()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L37",
+      "id": "tests_session_manager_bun_spec_createconnection",
+      "community": 3,
+      "norm_label": "createconnection()"
+    },
+    {
+      "label": "attachZeroSightHandler()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L42",
+      "id": "tests_session_manager_bun_spec_attachzerosighthandler",
+      "community": 3,
+      "norm_label": "attachzerosighthandler()"
+    },
+    {
+      "label": "trackBotMessage()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L43",
+      "id": "tests_session_manager_bun_spec_trackbotmessage",
+      "community": 3,
+      "norm_label": "trackbotmessage()"
+    },
+    {
+      "label": "stopKey()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L44",
+      "id": "tests_session_manager_bun_spec_stopkey",
+      "community": 3,
+      "norm_label": "stopkey()"
+    },
+    {
+      "label": "releaseKey()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L44",
+      "id": "tests_session_manager_bun_spec_releasekey",
+      "community": 3,
+      "norm_label": "releasekey()"
+    },
+    {
+      "label": "close()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L44",
+      "id": "tests_session_manager_bun_spec_close",
+      "community": 3,
+      "norm_label": "close()"
+    },
+    {
+      "label": "forgetUserPrefs()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L47",
+      "id": "tests_session_manager_bun_spec_forgetuserprefs",
+      "community": 3,
+      "norm_label": "forgetuserprefs()"
+    },
+    {
+      "label": "flushUserPrefs()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L48",
+      "id": "tests_session_manager_bun_spec_flushuserprefs",
+      "community": 3,
+      "norm_label": "flushuserprefs()"
+    },
+    {
+      "label": "naruyaizumi()",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L51",
+      "id": "tests_session_manager_bun_spec_naruyaizumi",
+      "community": 3,
+      "norm_label": "naruyaizumi()"
+    },
+    {
+      "label": "manager",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L65",
+      "id": "tests_session_manager_bun_spec_manager",
+      "community": 3,
+      "norm_label": "manager"
+    },
+    {
+      "label": "first",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L67",
+      "id": "tests_session_manager_bun_spec_first",
+      "community": 3,
+      "norm_label": "first"
+    },
+    {
+      "label": "mismatch",
+      "file_type": "code",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L90",
+      "id": "tests_session_manager_bun_spec_mismatch",
+      "community": 3,
+      "norm_label": "mismatch"
+    },
+    {
+      "label": "socket-presence.test.js",
+      "file_type": "code",
+      "source_file": "tests/socket-presence.test.js",
+      "source_location": "L1",
+      "id": "tests_socket_presence_test_js",
+      "community": 5,
+      "norm_label": "socket-presence.test.js"
+    },
+    {
+      "label": "ev",
+      "file_type": "code",
+      "source_file": "tests/socket-presence.test.js",
+      "source_location": "L7",
+      "id": "tests_socket_presence_test_ev",
+      "community": 5,
+      "norm_label": "ev"
+    },
+    {
+      "label": "presenceCalls",
+      "file_type": "code",
+      "source_file": "tests/socket-presence.test.js",
+      "source_location": "L8",
+      "id": "tests_socket_presence_test_presencecalls",
+      "community": 5,
+      "norm_label": "presencecalls"
+    },
+    {
+      "label": "sentNodes",
+      "file_type": "code",
+      "source_file": "tests/socket-presence.test.js",
+      "source_location": "L9",
+      "id": "tests_socket_presence_test_sentnodes",
+      "community": 5,
+      "norm_label": "sentnodes"
+    },
+    {
+      "label": "sock",
+      "file_type": "code",
+      "source_file": "tests/socket-presence.test.js",
+      "source_location": "L10",
+      "id": "tests_socket_presence_test_sock",
+      "community": 5,
+      "norm_label": "sock"
+    },
+    {
+      "label": "temp-files.test.js",
+      "file_type": "code",
+      "source_file": "tests/temp-files.test.js",
+      "source_location": "L1",
+      "id": "tests_temp_files_test_js",
+      "community": 8,
+      "norm_label": "temp-files.test.js"
+    },
+    {
+      "label": "stale",
+      "file_type": "code",
+      "source_file": "tests/temp-files.test.js",
+      "source_location": "L10",
+      "id": "tests_temp_files_test_stale",
+      "community": 8,
+      "norm_label": "stale"
+    },
+    {
+      "label": "unrelated",
+      "file_type": "code",
+      "source_file": "tests/temp-files.test.js",
+      "source_location": "L11",
+      "id": "tests_temp_files_test_unrelated",
+      "community": 8,
+      "norm_label": "unrelated"
+    },
+    {
+      "label": "oldDate",
+      "file_type": "code",
+      "source_file": "tests/temp-files.test.js",
+      "source_location": "L15",
+      "id": "tests_temp_files_test_olddate",
+      "community": 8,
+      "norm_label": "olddate"
+    },
+    {
+      "label": "user-prefs.test.js",
+      "file_type": "code",
+      "source_file": "tests/user-prefs.test.js",
+      "source_location": "L1",
+      "id": "tests_user_prefs_test_js",
+      "community": 11,
+      "norm_label": "user-prefs.test.js"
+    },
+    {
+      "label": "work-queue.test.js",
+      "file_type": "code",
+      "source_file": "tests/work-queue.test.js",
+      "source_location": "L1",
+      "id": "tests_work_queue_test_js",
+      "community": 12,
+      "norm_label": "work-queue.test.js"
+    },
+    {
+      "label": "queue",
+      "file_type": "code",
+      "source_file": "tests/work-queue.test.js",
+      "source_location": "L6",
+      "id": "tests_work_queue_test_queue",
+      "community": 12,
+      "norm_label": "queue"
+    },
+    {
+      "label": "first",
+      "file_type": "code",
+      "source_file": "tests/work-queue.test.js",
+      "source_location": "L8",
+      "id": "tests_work_queue_test_first",
+      "community": 12,
+      "norm_label": "first"
+    },
+    {
+      "label": "second",
+      "file_type": "code",
+      "source_file": "tests/work-queue.test.js",
+      "source_location": "L9",
+      "id": "tests_work_queue_test_second",
+      "community": 12,
+      "norm_label": "second"
     },
     {
       "label": "DISCLAIMER.md",
@@ -844,7 +1924,7 @@
       "label": "Comandos Dispon\u00edveis no Chat Pr\u00f3prio",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L23",
+      "source_location": "L24",
       "id": "sord_selfsticker_readme_comandos_dispon\u00edveis_no_chat_pr\u00f3prio",
       "community": 2,
       "norm_label": "comandos disponiveis no chat proprio"
@@ -853,7 +1933,7 @@
       "label": "Garantia de Privacidade Zero-Sight",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L33",
+      "source_location": "L35",
       "id": "sord_selfsticker_readme_garantia_de_privacidade_zero_sight",
       "community": 2,
       "norm_label": "garantia de privacidade zero-sight"
@@ -862,7 +1942,7 @@
       "label": "\ud83c\uddfa\ud83c\uddf8 English",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L40",
+      "source_location": "L42",
       "id": "sord_selfsticker_readme_english",
       "community": 2,
       "norm_label": "\ud83c\uddfa\ud83c\uddf8 english"
@@ -871,7 +1951,7 @@
       "label": "Overview",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L42",
+      "source_location": "L44",
       "id": "sord_selfsticker_readme_overview",
       "community": 2,
       "norm_label": "overview"
@@ -880,7 +1960,7 @@
       "label": "Self-Chat Commands",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L51",
+      "source_location": "L54",
       "id": "sord_selfsticker_readme_self_chat_commands",
       "community": 2,
       "norm_label": "self-chat commands"
@@ -889,7 +1969,7 @@
       "label": "Zero-Sight Security Policy",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L61",
+      "source_location": "L65",
       "id": "sord_selfsticker_readme_zero_sight_security_policy",
       "community": 2,
       "norm_label": "zero-sight security policy"
@@ -898,79 +1978,79 @@
       "label": "\ud83d\udee0\ufe0f Instala\u00e7\u00e3o e Execu\u00e7\u00e3o / Setup & Run",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L68",
+      "source_location": "L72",
       "id": "sord_selfsticker_readme_instala\u00e7\u00e3o_e_execu\u00e7\u00e3o_setup_run",
-      "community": 4,
+      "community": 2,
       "norm_label": "\ud83d\udee0\ufe0f instalacao e execucao / setup & run"
     },
     {
       "label": "Requisitos / Prerequisites",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L70",
+      "source_location": "L74",
       "id": "sord_selfsticker_readme_requisitos_prerequisites",
-      "community": 4,
+      "community": 2,
       "norm_label": "requisitos / prerequisites"
     },
     {
       "label": "1. Clonar e Instalar / Clone & Install",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L74",
+      "source_location": "L78",
       "id": "sord_selfsticker_readme_1_clonar_e_instalar_clone_install",
-      "community": 4,
+      "community": 2,
       "norm_label": "1. clonar e instalar / clone & install"
     },
     {
       "label": "code:bash (git clone https://github.com/sordinni/sord-selfsticker.git)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L75",
+      "source_location": "L79",
       "id": "sord_selfsticker_readme_codeblock_1",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:bash (git clone https://github.com/sordinni/sord-selfsticker.git)"
     },
     {
       "label": "2. Configura\u00e7\u00e3o / Configuration",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L81",
+      "source_location": "L85",
       "id": "sord_selfsticker_readme_2_configura\u00e7\u00e3o_configuration",
-      "community": 4,
+      "community": 2,
       "norm_label": "2. configuracao / configuration"
     },
     {
       "label": "code:bash (cp .env.example .env)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L83",
+      "source_location": "L87",
       "id": "sord_selfsticker_readme_codeblock_2",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:bash (cp .env.example .env)"
     },
     {
       "label": "3. Iniciar o Servidor / Start the Server",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L87",
+      "source_location": "L91",
       "id": "sord_selfsticker_readme_3_iniciar_o_servidor_start_the_server",
-      "community": 4,
+      "community": 2,
       "norm_label": "3. iniciar o servidor / start the server"
     },
     {
       "label": "code:bash (npm start)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L88",
+      "source_location": "L92",
       "id": "sord_selfsticker_readme_codeblock_3",
-      "community": 4,
+      "community": 2,
       "norm_label": "code:bash (npm start)"
     },
     {
       "label": "\ud83d\udce1 API Endpoints",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L95",
+      "source_location": "L99",
       "id": "sord_selfsticker_readme_api_endpoints",
       "community": 2,
       "norm_label": "\ud83d\udce1 api endpoints"
@@ -979,7 +2059,7 @@
       "label": "`POST /api/sejabot/pair`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L97",
+      "source_location": "L101",
       "id": "sord_selfsticker_readme_post_api_sejabot_pair",
       "community": 2,
       "norm_label": "`post /api/sejabot/pair`"
@@ -988,7 +2068,7 @@
       "label": "code:json ({ \"phone\": \"+5511999998888\" })",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L100",
+      "source_location": "L104",
       "id": "sord_selfsticker_readme_codeblock_4",
       "community": 2,
       "norm_label": "code:json ({ \"phone\": \"+5511999998888\" })"
@@ -997,7 +2077,7 @@
       "label": "code:json ({)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L104",
+      "source_location": "L108",
       "id": "sord_selfsticker_readme_codeblock_5",
       "community": 2,
       "norm_label": "code:json ({)"
@@ -1006,7 +2086,7 @@
       "label": "`GET /api/sejabot/status?sessionId=5511999998888`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L113",
+      "source_location": "L117",
       "id": "sord_selfsticker_readme_get_api_sejabot_status_sessionid_5511999998888",
       "community": 2,
       "norm_label": "`get /api/sejabot/status?sessionid=5511999998888`"
@@ -1015,7 +2095,7 @@
       "label": "code:json ({)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L116",
+      "source_location": "L120",
       "id": "sord_selfsticker_readme_codeblock_6",
       "community": 2,
       "norm_label": "code:json ({)"
@@ -1024,7 +2104,7 @@
       "label": "`POST /api/sejabot/disconnect`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L124",
+      "source_location": "L128",
       "id": "sord_selfsticker_readme_post_api_sejabot_disconnect",
       "community": 2,
       "norm_label": "`post /api/sejabot/disconnect`"
@@ -1033,7 +2113,7 @@
       "label": "code:json ({ \"sessionId\": \"5511999998888\" })",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L127",
+      "source_location": "L131",
       "id": "sord_selfsticker_readme_codeblock_7",
       "community": 2,
       "norm_label": "code:json ({ \"sessionid\": \"5511999998888\" })"
@@ -1042,7 +2122,7 @@
       "label": "`POST /api/sejabot/enviar`",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L131",
+      "source_location": "L135",
       "id": "sord_selfsticker_readme_post_api_sejabot_enviar",
       "community": 2,
       "norm_label": "`post /api/sejabot/enviar`"
@@ -1051,7 +2131,7 @@
       "label": "code:json ({ \"message\": \"O bot foi atualizado com novas fun\u00e7\u00f5es!\" })",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L134",
+      "source_location": "L138",
       "id": "sord_selfsticker_readme_codeblock_8",
       "community": 2,
       "norm_label": "code:json ({ \"message\": \"o bot foi atualizado com novas funcoes!\" })"
@@ -1060,7 +2140,7 @@
       "label": "code:json ({)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L138",
+      "source_location": "L142",
       "id": "sord_selfsticker_readme_codeblock_9",
       "community": 2,
       "norm_label": "code:json ({)"
@@ -1069,7 +2149,7 @@
       "label": "\ud83d\udc33 Docker Deployment",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L150",
+      "source_location": "L154",
       "id": "sord_selfsticker_readme_docker_deployment",
       "community": 2,
       "norm_label": "\ud83d\udc33 docker deployment"
@@ -1078,7 +2158,7 @@
       "label": "code:bash (docker-compose up -d --build)",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L152",
+      "source_location": "L156",
       "id": "sord_selfsticker_readme_codeblock_10",
       "community": 2,
       "norm_label": "code:bash (docker-compose up -d --build)"
@@ -1087,7 +2167,7 @@
       "label": "\ud83d\udcc4 Licen\u00e7a / License",
       "file_type": "document",
       "source_file": "README.md",
-      "source_location": "L158",
+      "source_location": "L162",
       "id": "sord_selfsticker_readme_licen\u00e7a_license",
       "community": 2,
       "norm_label": "\ud83d\udcc4 licenca / license"
@@ -1163,6 +2243,60 @@
       "id": "sord_selfsticker_security_4_reporting_security_vulnerabilities",
       "community": 6,
       "norm_label": "4. reporting security vulnerabilities"
+    },
+    {
+      "label": "app",
+      "file_type": "code",
+      "source_file": "src/index.js",
+      "source_location": "L7",
+      "community": 0,
+      "norm_label": "app",
+      "id": "src_index_app"
+    },
+    {
+      "label": "validation",
+      "file_type": "code",
+      "source_file": "src/index.js",
+      "source_location": "L47",
+      "community": 0,
+      "norm_label": "validation",
+      "id": "src_index_validation"
+    },
+    {
+      "label": "rateCheck",
+      "file_type": "code",
+      "source_file": "src/index.js",
+      "source_location": "L55",
+      "community": 0,
+      "norm_label": "ratecheck",
+      "id": "src_index_ratecheck"
+    },
+    {
+      "label": "cleanPhone",
+      "file_type": "code",
+      "source_file": "src/index.js",
+      "source_location": "L90",
+      "community": 0,
+      "norm_label": "cleanphone",
+      "id": "src_index_cleanphone"
+    },
+    {
+      "label": "status",
+      "file_type": "code",
+      "source_file": "src/index.js",
+      "source_location": "L91",
+      "community": 0,
+      "norm_label": "status",
+      "id": "src_index_status"
+    },
+    {
+      "label": "text",
+      "file_type": "code",
+      "source_file": "src/index.js",
+      "source_location": "L133",
+      "community": 0,
+      "norm_label": "text",
+      "id": "src_index_text"
     }
   ],
   "links": [
@@ -1290,6 +2424,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "sord_selfsticker_package_scripts",
+      "target": "sord_selfsticker_package_scripts_test",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
       "source_location": "L24",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -1367,6 +2511,146 @@
       "target": "sord_selfsticker_package_dependencies_sharp"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_js",
+      "target": "src_security_sanitizer_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_js",
+      "target": "security_sanitizer_validateandcleanphone",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_app_js",
+      "target": "security_sanitizer_checkpairinglimits",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_js",
+      "target": "src_security_rate_limit_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_app_js",
+      "target": "security_rate_limit_fixedwindowlimiter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_app_js",
+      "target": "src_app_isallowedorigin",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app.js",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "src_app_js",
+      "target": "src_app_tokensmatch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/app.js",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "src_app_js",
+      "target": "src_app_createapp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_index_js",
+      "target": "src_app_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/app.test.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_app_test_js",
+      "target": "src_app_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_index_js",
+      "target": "src_app_createapp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/app.test.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_app_test_js",
+      "target": "src_app_createapp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_index_main",
+      "target": "src_app_createapp",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/config.js",
@@ -1412,12 +2696,23 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "src/baileys/socket.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_baileys_socket_js",
+      "target": "src_config_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "src/baileys/zero-sight.js",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_baileys_zero_sight_js",
-      "target": "src_config_js",
-      "confidence_score": 1.0
+      "target": "src_config_js"
     },
     {
       "relation": "imports_from",
@@ -1429,6 +2724,28 @@
       "confidence_score": 1.0,
       "source": "src_security_sanitizer_js",
       "target": "src_config_js"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/temp-files.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_security_temp_files_js",
+      "target": "src_config_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "src_config_js",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -1451,6 +2768,28 @@
       "confidence_score": 1.0,
       "source": "src_sticker_user_prefs_js",
       "target": "src_config_js"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/temp-files.test.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "tests_temp_files_test_js",
+      "target": "src_config_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/user-prefs.test.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tests_user_prefs_test_js",
+      "target": "src_config_js",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -1478,12 +2817,23 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "src/baileys/socket.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_baileys_socket_js",
+      "target": "src_config_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "src/baileys/zero-sight.js",
       "source_location": "L19",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_baileys_zero_sight_js",
-      "target": "src_config_config",
-      "confidence_score": 1.0
+      "target": "src_config_config"
     },
     {
       "relation": "imports",
@@ -1495,6 +2845,28 @@
       "confidence_score": 1.0,
       "source": "src_security_sanitizer_js",
       "target": "src_config_config"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/temp-files.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "src_security_temp_files_js",
+      "target": "src_config_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "src_config_config",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports",
@@ -1519,6 +2891,28 @@
       "target": "src_config_config"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/temp-files.test.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "tests_temp_files_test_js",
+      "target": "src_config_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/user-prefs.test.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tests_user_prefs_test_js",
+      "target": "src_config_config",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -1539,6 +2933,38 @@
       "confidence_score": 1.0,
       "source": "src_index_js",
       "target": "baileys_session_manager_sessionmanager"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_index_js",
+      "target": "src_security_temp_files_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_index_js",
+      "target": "security_temp_files_cleanupstaletempdirectories",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L126",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "src_index_js",
+      "target": "src_index_main"
     },
     {
       "relation": "imports_from",
@@ -1629,19 +3055,20 @@
       "source_file": "src/index.js",
       "source_location": "L133",
       "weight": 1.0,
-      "source": "src_index_js",
-      "target": "src_index_text",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "src/index.js",
-      "source_location": "L126",
-      "weight": 1.0,
       "confidence_score": 1.0,
       "source": "src_index_js",
-      "target": "src_index_main"
+      "target": "src_index_text"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/index.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_index_main",
+      "target": "security_temp_files_cleanupstaletempdirectories",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -1772,6 +3199,61 @@
       "target": "baileys_zero_sight_attachzerosighthandler"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/session-manager.js",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_baileys_session_manager_js",
+      "target": "baileys_zero_sight_mediaqueue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/session-manager.js",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "src_baileys_session_manager_js",
+      "target": "baileys_zero_sight_trackbotmessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/session-manager.js",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "src_baileys_session_manager_js",
+      "target": "src_sticker_user_prefs_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/session-manager.js",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "src_baileys_session_manager_js",
+      "target": "sticker_user_prefs_forgetuserprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/session-manager.js",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "src_baileys_session_manager_js",
+      "target": "sticker_user_prefs_flushuserprefs",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/baileys/session-manager.js",
@@ -1825,11 +3307,31 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/baileys/session-manager.js",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "baileys_session_manager_sessionmanager",
+      "target": "baileys_session_manager_sessionmanager_restoresessions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/session-manager.js",
       "source_location": "L33",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "baileys_session_manager_sessionmanager",
       "target": "baileys_session_manager_sessionmanager_getsessionpath"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/session-manager.js",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "baileys_session_manager_sessionmanager",
+      "target": "baileys_session_manager_sessionmanager_schedulereconnect",
+      "confidence_score": 1.0
     },
     {
       "relation": "method",
@@ -1865,6 +3367,16 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "src/baileys/session-manager.js",
+      "source_location": "L417",
+      "weight": 1.0,
+      "source": "baileys_session_manager_sessionmanager",
+      "target": "baileys_session_manager_sessionmanager_shutdown",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/session-manager.js",
       "source_location": "L140",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -1887,9 +3399,9 @@
       "source_file": "src/baileys/session-manager.js",
       "source_location": "L336",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "baileys_session_manager_sessionmanager",
-      "target": "baileys_session_manager_sessionmanager_getregisteredusers",
-      "confidence_score": 1.0
+      "target": "baileys_session_manager_sessionmanager_getregisteredusers"
     },
     {
       "relation": "method",
@@ -1897,9 +3409,9 @@
       "source_file": "src/baileys/session-manager.js",
       "source_location": "L384",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "baileys_session_manager_sessionmanager",
-      "target": "baileys_session_manager_sessionmanager_broadcast",
-      "confidence_score": 1.0
+      "target": "baileys_session_manager_sessionmanager_broadcast"
     },
     {
       "relation": "imports",
@@ -1908,8 +3420,19 @@
       "source_file": "src/baileys/zero-sight.js",
       "source_location": "L20",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "src_baileys_zero_sight_js",
-      "target": "baileys_session_manager_sessionmanager",
+      "target": "baileys_session_manager_sessionmanager"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/session-manager.js",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "baileys_session_manager_sessionmanager_init",
+      "target": "baileys_session_manager_sessionmanager_restoresessions",
       "confidence_score": 1.0
     },
     {
@@ -1922,6 +3445,28 @@
       "confidence_score": 1.0,
       "source": "baileys_session_manager_sessionmanager_init",
       "target": "baileys_session_manager_sessionmanager_connectsocket"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/session-manager.js",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "baileys_session_manager_sessionmanager_restoresessions",
+      "target": "baileys_session_manager_sessionmanager_connectsocket",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/session-manager.js",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "baileys_session_manager_sessionmanager_restoresessions",
+      "target": "baileys_session_manager_sessionmanager_schedulereconnect",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -1985,8 +3530,51 @@
       "source_file": "src/baileys/session-manager.js",
       "source_location": "L385",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "baileys_session_manager_sessionmanager_broadcast",
-      "target": "baileys_session_manager_sessionmanager_getregisteredusers",
+      "target": "baileys_session_manager_sessionmanager_getregisteredusers"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/socket.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_baileys_socket_js",
+      "target": "src_security_limited_stream_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/socket.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_baileys_socket_js",
+      "target": "security_limited_stream_medialimiterror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/socket.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "src_baileys_socket_js",
+      "target": "security_limited_stream_readlimitedstream",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/socket.js",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_baileys_socket_js",
+      "target": "baileys_socket_enforceofflinepresence",
       "confidence_score": 1.0
     },
     {
@@ -1998,6 +3586,127 @@
       "confidence_score": 1.0,
       "source": "src_baileys_socket_js",
       "target": "baileys_socket_naruyaizumi"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/socket-presence.test.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_socket_presence_test_js",
+      "target": "src_baileys_socket_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/socket.js",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "baileys_socket_naruyaizumi",
+      "target": "baileys_socket_enforceofflinepresence",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/socket-presence.test.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_socket_presence_test_js",
+      "target": "baileys_socket_enforceofflinepresence",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "src_security_work_queue_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "security_work_queue_workqueue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "security_work_queue_queuefullerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "src_security_limited_stream_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "security_limited_stream_medialimiterror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "security_limited_stream_readlimitedstream",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "src_security_live_message_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "security_live_message_islivemessage",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -2042,6 +3751,28 @@
       "confidence_score": 1.0,
       "source": "src_baileys_zero_sight_js",
       "target": "sticker_converter_setstickermetadata"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "src_sticker_audio_sticker_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "sticker_audio_sticker_sendaudiosticker",
+      "confidence_score": 1.0
     },
     {
       "relation": "imports_from",
@@ -2112,11 +3843,51 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "baileys_zero_sight_mediaqueue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
       "source_location": "L21",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "src_baileys_zero_sight_js",
       "target": "baileys_zero_sight_botsentmsgids"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "baileys_zero_sight_attachedsockets",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "baileys_zero_sight_normalizejididentity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "src_baileys_zero_sight_js",
+      "target": "baileys_zero_sight_resolvelidmappingselfmatch",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2183,6 +3954,17 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "baileys_zero_sight_resolvelidmappingselfmatch",
+      "target": "baileys_zero_sight_normalizejididentity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
       "source_location": "L44",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -2199,6 +3981,153 @@
       "confidence_score": 1.0,
       "source": "baileys_zero_sight_sendsticker",
       "target": "baileys_zero_sight_trackbotmessage"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L160",
+      "weight": 1.0,
+      "source": "baileys_zero_sight_downloadmedia",
+      "target": "security_limited_stream_readlimitedstream",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/baileys/zero-sight.js",
+      "source_location": "L151",
+      "weight": 1.0,
+      "source": "baileys_zero_sight_downloadmedia",
+      "target": "tests_self_chat_bun_spec_downloadmediamessage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/limited-stream.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_security_limited_stream_js",
+      "target": "security_limited_stream_medialimiterror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/limited-stream.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "src_security_limited_stream_js",
+      "target": "security_limited_stream_readlimitedstream",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/limited-stream.test.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_limited_stream_test_js",
+      "target": "src_security_limited_stream_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/limited-stream.test.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_limited_stream_test_js",
+      "target": "security_limited_stream_medialimiterror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/limited-stream.test.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_limited_stream_test_js",
+      "target": "security_limited_stream_readlimitedstream",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/live-message.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "src_security_live_message_js",
+      "target": "security_live_message_startedat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/live-message.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "src_security_live_message_js",
+      "target": "security_live_message_islivemessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/live-message.test.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_live_message_test_js",
+      "target": "src_security_live_message_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/live-message.test.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_live_message_test_js",
+      "target": "security_live_message_islivemessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/rate-limit.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_security_rate_limit_js",
+      "target": "security_rate_limit_fixedwindowlimiter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/rate-limit.js",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "security_rate_limit_fixedwindowlimiter",
+      "target": "security_rate_limit_fixedwindowlimiter_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/rate-limit.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "security_rate_limit_fixedwindowlimiter",
+      "target": "security_rate_limit_fixedwindowlimiter_allow",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2239,6 +4168,516 @@
       "confidence_score": 1.0,
       "source": "src_security_sanitizer_js",
       "target": "security_sanitizer_checkpairinglimits"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/temp-files.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "src_security_temp_files_js",
+      "target": "security_temp_files_prefixes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/temp-files.js",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "src_security_temp_files_js",
+      "target": "security_temp_files_maketempdirectory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/temp-files.js",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "src_security_temp_files_js",
+      "target": "security_temp_files_cleanupstaletempdirectories",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "src_security_temp_files_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/converter.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_sticker_converter_js",
+      "target": "src_security_temp_files_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/temp-files.test.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tests_temp_files_test_js",
+      "target": "src_security_temp_files_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "security_temp_files_maketempdirectory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/converter.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "src_sticker_converter_js",
+      "target": "security_temp_files_maketempdirectory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/temp-files.test.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tests_temp_files_test_js",
+      "target": "security_temp_files_maketempdirectory",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L185",
+      "weight": 1.0,
+      "source": "sticker_audio_sticker_sendaudiosticker",
+      "target": "security_temp_files_maketempdirectory"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/sticker/converter.js",
+      "source_location": "L127",
+      "weight": 1.0,
+      "source": "sticker_converter_createstickervideo",
+      "target": "security_temp_files_maketempdirectory"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/temp-files.test.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tests_temp_files_test_js",
+      "target": "security_temp_files_cleanupstaletempdirectories",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "src_security_work_queue_js",
+      "target": "security_work_queue_queuefullerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "src_security_work_queue_js",
+      "target": "security_work_queue_workqueue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/work-queue.test.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_work_queue_test_js",
+      "target": "src_security_work_queue_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/work-queue.test.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_work_queue_test_js",
+      "target": "security_work_queue_queuefullerror",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "security_work_queue_workqueue",
+      "target": "security_work_queue_workqueue_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "security_work_queue_workqueue",
+      "target": "security_work_queue_workqueue_run",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "security_work_queue_workqueue",
+      "target": "security_work_queue_workqueue_drain",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L69",
+      "weight": 1.0,
+      "source": "security_work_queue_workqueue",
+      "target": "security_work_queue_workqueue_stopkey",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "security_work_queue_workqueue",
+      "target": "security_work_queue_workqueue_releasekey",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "src/security/work-queue.js",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "security_work_queue_workqueue",
+      "target": "security_work_queue_workqueue_close",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/work-queue.test.js",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "tests_work_queue_test_js",
+      "target": "security_work_queue_workqueue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "src_sticker_converter_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "sticker_converter_addexiftowebp",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "sticker_converter_createexifbuffer",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "sticker_audio_sticker_execfileasync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "sticker_audio_sticker_installaudiostickerencoding",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "sticker_audio_sticker_audiostickerpayload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L100",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "sticker_audio_sticker_quotecontext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "sticker_audio_sticker_fallbackwaveform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L129",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "sticker_audio_sticker_computewaveform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L172",
+      "weight": 1.0,
+      "source": "src_sticker_audio_sticker_js",
+      "target": "sticker_audio_sticker_sendaudiosticker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_audio_sticker_test_js",
+      "target": "src_sticker_audio_sticker_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ffmpeg-stickers.test.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_ffmpeg_stickers_test_js",
+      "target": "src_sticker_audio_sticker_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L131",
+      "weight": 1.0,
+      "source": "sticker_audio_sticker_computewaveform",
+      "target": "sticker_audio_sticker_execfileasync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L201",
+      "weight": 1.0,
+      "source": "sticker_audio_sticker_sendaudiosticker",
+      "target": "sticker_audio_sticker_execfileasync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L315",
+      "weight": 1.0,
+      "source": "sticker_audio_sticker_sendaudiosticker",
+      "target": "sticker_audio_sticker_installaudiostickerencoding",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_audio_sticker_test_js",
+      "target": "sticker_audio_sticker_installaudiostickerencoding",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L307",
+      "weight": 1.0,
+      "source": "sticker_audio_sticker_sendaudiosticker",
+      "target": "sticker_audio_sticker_audiostickerpayload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_audio_sticker_test_js",
+      "target": "sticker_audio_sticker_audiostickerpayload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L312",
+      "weight": 1.0,
+      "source": "sticker_audio_sticker_sendaudiosticker",
+      "target": "sticker_audio_sticker_quotecontext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L146",
+      "weight": 1.0,
+      "source": "sticker_audio_sticker_computewaveform",
+      "target": "sticker_audio_sticker_fallbackwaveform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L283",
+      "weight": 1.0,
+      "source": "sticker_audio_sticker_sendaudiosticker",
+      "target": "sticker_audio_sticker_computewaveform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "tests_audio_sticker_test_js",
+      "target": "sticker_audio_sticker_sendaudiosticker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ffmpeg-stickers.test.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_ffmpeg_stickers_test_js",
+      "target": "sticker_audio_sticker_sendaudiosticker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L226",
+      "weight": 1.0,
+      "source": "sticker_audio_sticker_sendaudiosticker",
+      "target": "sticker_converter_createexifbuffer"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/sticker/audio-sticker.js",
+      "source_location": "L253",
+      "weight": 1.0,
+      "source": "sticker_audio_sticker_sendaudiosticker",
+      "target": "sticker_converter_addexiftowebp"
     },
     {
       "relation": "contains",
@@ -2299,6 +4738,28 @@
       "confidence_score": 1.0,
       "source": "src_sticker_converter_js",
       "target": "sticker_converter_createstickervideo"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/converter.test.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "tests_converter_test_js",
+      "target": "src_sticker_converter_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ffmpeg-stickers.test.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tests_ffmpeg_stickers_test_js",
+      "target": "src_sticker_converter_js",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -2378,6 +4839,39 @@
       "target": "sticker_converter_addexiftowebp"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/converter.test.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "tests_converter_test_js",
+      "target": "sticker_converter_setstickermetadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/converter.test.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "tests_converter_test_js",
+      "target": "sticker_converter_createstickerimage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ffmpeg-stickers.test.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tests_ffmpeg_stickers_test_js",
+      "target": "sticker_converter_createstickervideo",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/sticker/user-prefs.js",
@@ -2386,6 +4880,16 @@
       "confidence_score": 1.0,
       "source": "src_sticker_user_prefs_js",
       "target": "sticker_user_prefs_prefscache"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "src_sticker_user_prefs_js",
+      "target": "sticker_user_prefs_writelocks",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2411,6 +4915,26 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "src_sticker_user_prefs_js",
+      "target": "sticker_user_prefs_normalizeprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "src_sticker_user_prefs_js",
+      "target": "sticker_user_prefs_remember",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
       "source_location": "L34",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -2421,11 +4945,31 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "src_sticker_user_prefs_js",
+      "target": "sticker_user_prefs_loadraw",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
       "source_location": "L43",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "src_sticker_user_prefs_js",
       "target": "sticker_user_prefs_getuserprefs"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "src_sticker_user_prefs_js",
+      "target": "sticker_user_prefs_update",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2458,6 +5002,37 @@
       "target": "sticker_user_prefs_resetuserprefs"
     },
     {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L178",
+      "weight": 1.0,
+      "source": "src_sticker_user_prefs_js",
+      "target": "sticker_user_prefs_forgetuserprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L182",
+      "weight": 1.0,
+      "source": "src_sticker_user_prefs_js",
+      "target": "sticker_user_prefs_flushuserprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/user-prefs.test.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_user_prefs_test_js",
+      "target": "src_sticker_user_prefs_js",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
@@ -2467,6 +5042,39 @@
       "confidence_score": 1.0,
       "source": "sticker_user_prefs_getuserprefs",
       "target": "sticker_user_prefs_cleanphonenumber"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L89",
+      "weight": 1.0,
+      "source": "sticker_user_prefs_update",
+      "target": "sticker_user_prefs_cleanphonenumber",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L179",
+      "weight": 1.0,
+      "source": "sticker_user_prefs_forgetuserprefs",
+      "target": "sticker_user_prefs_cleanphonenumber",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L183",
+      "weight": 1.0,
+      "source": "sticker_user_prefs_flushuserprefs",
+      "target": "sticker_user_prefs_cleanphonenumber",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -2495,11 +5103,33 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "sticker_user_prefs_normalizeprefs",
+      "target": "sticker_user_prefs_getdefaultprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
       "source_location": "L46",
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "sticker_user_prefs_getuserprefs",
       "target": "sticker_user_prefs_getdefaultprefs"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L91",
+      "weight": 1.0,
+      "source": "sticker_user_prefs_update",
+      "target": "sticker_user_prefs_getdefaultprefs",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -2528,6 +5158,39 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "sticker_user_prefs_getuserprefs",
+      "target": "sticker_user_prefs_normalizeprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "sticker_user_prefs_getuserprefs",
+      "target": "sticker_user_prefs_remember",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "sticker_user_prefs_loadraw",
+      "target": "sticker_user_prefs_getprefsfilepath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
       "source_location": "L53",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -2544,6 +5207,28 @@
       "confidence_score": 1.0,
       "source": "sticker_user_prefs_setuserprefs",
       "target": "sticker_user_prefs_getprefsfilepath"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "sticker_user_prefs_getuserprefs",
+      "target": "sticker_user_prefs_loadraw",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/user-prefs.test.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_user_prefs_test_js",
+      "target": "sticker_user_prefs_getuserprefs",
+      "confidence_score": 1.0
     },
     {
       "relation": "calls",
@@ -2572,6 +5257,50 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "sticker_user_prefs_setuserprefs",
+      "target": "sticker_user_prefs_update",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L162",
+      "weight": 1.0,
+      "source": "sticker_user_prefs_toggleuserpref",
+      "target": "sticker_user_prefs_update",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
+      "source_location": "L175",
+      "weight": 1.0,
+      "source": "sticker_user_prefs_resetuserprefs",
+      "target": "sticker_user_prefs_update",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/user-prefs.test.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_user_prefs_test_js",
+      "target": "sticker_user_prefs_setuserprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/sticker/user-prefs.js",
       "source_location": "L109",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -2588,6 +5317,658 @@
       "confidence_score": 1.0,
       "source": "sticker_user_prefs_resetuserprefs",
       "target": "sticker_user_prefs_setuserprefs"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/user-prefs.test.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_user_prefs_test_js",
+      "target": "sticker_user_prefs_toggleuserpref",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/user-prefs.test.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_user_prefs_test_js",
+      "target": "sticker_user_prefs_resetuserprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/app.test.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tests_app_test_js",
+      "target": "tests_app_test_calls",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/app.test.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_app_test_js",
+      "target": "tests_app_test_manager",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/app.test.js",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "tests_app_test_js",
+      "target": "tests_app_test_config",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/app.test.js",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "tests_app_test_js",
+      "target": "tests_app_test_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/app.test.js",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "tests_app_test_js",
+      "target": "tests_app_test_server",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_audio_sticker_test_js",
+      "target": "tests_audio_sticker_test_fields",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "tests_audio_sticker_test_js",
+      "target": "tests_audio_sticker_test_upload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "tests_audio_sticker_test_js",
+      "target": "tests_audio_sticker_test_payload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "tests_audio_sticker_test_js",
+      "target": "tests_audio_sticker_test_root",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "tests_audio_sticker_test_js",
+      "target": "tests_audio_sticker_test_wrappers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/audio-sticker.test.js",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "tests_audio_sticker_test_js",
+      "target": "tests_audio_sticker_test_audiofields",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/converter.test.js",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "tests_converter_test_js",
+      "target": "tests_converter_test_defaultimg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/converter.test.js",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "tests_converter_test_js",
+      "target": "tests_converter_test_img",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/converter.test.js",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "tests_converter_test_js",
+      "target": "tests_converter_test_img2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ffmpeg-stickers.test.js",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "tests_ffmpeg_stickers_test_js",
+      "target": "tests_ffmpeg_stickers_test_execfileasync",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ffmpeg-stickers.test.js",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tests_ffmpeg_stickers_test_js",
+      "target": "tests_ffmpeg_stickers_test_mp4path",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ffmpeg-stickers.test.js",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "tests_ffmpeg_stickers_test_js",
+      "target": "tests_ffmpeg_stickers_test_img",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/ffmpeg-stickers.test.js",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "tests_ffmpeg_stickers_test_js",
+      "target": "tests_ffmpeg_stickers_test_sock",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/limited-stream.test.js",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "tests_limited_stream_test_js",
+      "target": "tests_limited_stream_test_stalled",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_updates",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_sends",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_audiocalls",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_downloadmediamessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_broadcast",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_createstickerimage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_createstickervideo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_setstickermetadata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_sendaudiosticker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_getuserprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_setuserprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_toggleuserpref",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_resetuserprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_sock",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L62",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_current",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/self-chat.bun.spec.js",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "tests_self_chat_bun_spec_js",
+      "target": "tests_self_chat_bun_spec_makemsg",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_savecreds",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_info",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_warn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_error",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_fetchversion",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_createconnection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_attachzerosighthandler",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_trackbotmessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_stopkey",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_releasekey",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_close",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_forgetuserprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_flushuserprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_naruyaizumi",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_manager",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L67",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_first",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/session-manager.bun.spec.js",
+      "source_location": "L90",
+      "weight": 1.0,
+      "source": "tests_session_manager_bun_spec_js",
+      "target": "tests_session_manager_bun_spec_mismatch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/socket-presence.test.js",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "tests_socket_presence_test_js",
+      "target": "tests_socket_presence_test_ev",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/socket-presence.test.js",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "tests_socket_presence_test_js",
+      "target": "tests_socket_presence_test_presencecalls",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/socket-presence.test.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tests_socket_presence_test_js",
+      "target": "tests_socket_presence_test_sentnodes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/socket-presence.test.js",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "tests_socket_presence_test_js",
+      "target": "tests_socket_presence_test_sock",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/temp-files.test.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "tests_temp_files_test_js",
+      "target": "tests_temp_files_test_stale",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/temp-files.test.js",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "tests_temp_files_test_js",
+      "target": "tests_temp_files_test_unrelated",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/temp-files.test.js",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "tests_temp_files_test_js",
+      "target": "tests_temp_files_test_olddate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/work-queue.test.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "tests_work_queue_test_js",
+      "target": "tests_work_queue_test_queue",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/work-queue.test.js",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "tests_work_queue_test_js",
+      "target": "tests_work_queue_test_first",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tests/work-queue.test.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "tests_work_queue_test_js",
+      "target": "tests_work_queue_test_second",
+      "confidence_score": 1.0
     },
     {
       "relation": "contains",
@@ -2875,9 +6256,9 @@
       "source_file": "README.md",
       "source_location": "L131",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sord_selfsticker_readme_api_endpoints",
-      "target": "sord_selfsticker_readme_post_api_sejabot_enviar",
-      "confidence_score": 1.0
+      "target": "sord_selfsticker_readme_post_api_sejabot_enviar"
     },
     {
       "relation": "contains",
@@ -2925,9 +6306,9 @@
       "source_file": "README.md",
       "source_location": "L134",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sord_selfsticker_readme_post_api_sejabot_enviar",
-      "target": "sord_selfsticker_readme_codeblock_8",
-      "confidence_score": 1.0
+      "target": "sord_selfsticker_readme_codeblock_8"
     },
     {
       "relation": "contains",
@@ -2935,9 +6316,9 @@
       "source_file": "README.md",
       "source_location": "L138",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sord_selfsticker_readme_post_api_sejabot_enviar",
-      "target": "sord_selfsticker_readme_codeblock_9",
-      "confidence_score": 1.0
+      "target": "sord_selfsticker_readme_codeblock_9"
     },
     {
       "relation": "contains",
@@ -2955,9 +6336,9 @@
       "source_file": "README.md",
       "source_location": "L152",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "sord_selfsticker_readme_docker_deployment",
-      "target": "sord_selfsticker_readme_codeblock_10",
-      "confidence_score": 1.0
+      "target": "sord_selfsticker_readme_codeblock_10"
     },
     {
       "relation": "contains",
@@ -3031,5 +6412,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "2a6ba51de52b7f6c8c27836184b581d83835c236"
+  "built_at_commit": "681ed6bddc8cedc39365298c30782b5f742ec170"
 }

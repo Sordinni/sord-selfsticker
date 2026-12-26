@@ -15,7 +15,7 @@ export const config = {
   tempDir: path.resolve(process.env.TEMP_DIR || path.join(os.tmpdir(), "sord-selfsticker")),
   stickerPackName: process.env.STICKER_PACK_NAME || "twitter - @sordbot",
   stickerPackAuthor: process.env.STICKER_PACK_AUTHOR ?? "",
-  maxVideoDurationSeconds: Number(process.env.MAX_VIDEO_DURATION_SECONDS) || 10,
+  maxVideoDurationSeconds: Number(process.env.MAX_VIDEO_DURATION_SECONDS) || 15,
   maxMediaBytes: Number(process.env.MAX_MEDIA_BYTES) || 32 * 1024 * 1024,
   maxStickerSizeBytes: 1024 * 1024, // 1MB WhatsApp limit
   rateLimitPairingPerIp: Number(process.env.RATE_LIMIT_PAIRING_PER_IP) || 3,

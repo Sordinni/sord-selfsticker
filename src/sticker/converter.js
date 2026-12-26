@@ -129,7 +129,7 @@ export async function createStickerVideo(
   const outputPath = path.join(tmpDir, "output.webp");
 
   const durationSec = Math.max(1, config.maxVideoDurationSeconds) + 1;
-  const deadline = Date.now() + 30000;
+  const deadline = Date.now() + 45000;
 
   const configs = [
     { fps: 30, size: targetSize, duration: durationSec, q: 40 },
@@ -139,6 +139,8 @@ export async function createStickerVideo(
     { fps: 15, size: Math.min(targetSize, 256), duration: durationSec, q: 25 },
     { fps: 10, size: Math.min(targetSize, 256), duration: durationSec, q: 20 },
     { fps: 10, size: Math.min(targetSize, 192), duration: Math.min(8, durationSec), q: 15 },
+    { fps: 8, size: Math.min(targetSize, 160), duration: Math.min(6, durationSec), q: 12 },
+    { fps: 8, size: Math.min(targetSize, 144), duration: Math.min(5, durationSec), q: 10 },
   ];
 
   try {
@@ -159,7 +161,7 @@ export async function createStickerVideo(
         "-y",
         "-protocol_whitelist", "file",
         "-loglevel", "error",
-        "-threads", "1",
+        "-threads", "2",
         "-t", String(conf.duration),
         "-i", inputPath,
         "-vcodec", "libwebp",
